@@ -1,0 +1,2407 @@
+RID: JUJ5W42R014	
+Job Title:Protein Sequence				
+Program: BLASTP 
+Query: unnamed protein product ID: lcl|Query_9093911(amino acid) Length: 626
+Database: swissprot Non-redundant UniProtKB/SwissProt sequences
+	
+Sequences producing significant alignments:
+                                                                  Scientific      Common                     Max    Total Query   E   Per.   Acc.                        
+Description                                                       Name            Name            Taxid      Score  Score cover Value Ident  Len        Accession        
+RecName: Full=Uncharacterized aarF domain-containing protein...   Homo sapiens    human           9606       1270   1270  100%  0.0   100.00 626        Q7Z695.1         
+RecName: Full=Uncharacterized aarF domain-containing protein...   Mus musculus    house mouse     10090      920    920   99%   0.0   74.76  617        Q6NSR3.1         
+RecName: Full=ABC1 family protein C21C3.03, mitochondrial;...     Schizosaccha... NA              284812     261    261   85%   9e-77 30.18  692        Q9P7M0.2         
+RecName: Full=ABC1 family protein YPL109C, mitochondrial; Flag... Saccharomyce... NA              559292     205    300   72%   1e-56 34.83  657        Q02981.2         
+RecName: Full=Probable serine/threonine-protein kinase abkC...    Dictyosteliu... NA              44689      195    274   73%   1e-52 33.24  689        Q55G83.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Chromobacter... NA              243365     118    167   66%   7e-27 28.99  508        Q7NZD1.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Neisseria me... NA              122586     116    116   54%   2e-26 29.15  503        Q9K0N0.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Neisseria me... NA              122587     112    112   54%   5e-25 28.57  503        Q9JVQ5.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Leptothrix c... NA              395495     110    162   62%   2e-24 28.48  522        B1XWR5.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Ralstonia ps... NA              267608     110    154   63%   4e-24 30.38  525        Q8Y275.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Vibrio chole... NA              345073     107    107   50%   3e-23 25.24  544        A5F4G3.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Vibrio chole... NA              579112     107    107   50%   3e-23 25.24  544        C3LPS7.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Vibrio campb... NA              2902295    107    107   53%   3e-23 26.81  544        A7MTX4.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           [Acidovorax]... NA              535289     106    155   63%   5e-23 28.88  521        B9ME24.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Paracidovora... NA              397945     106    153   77%   5e-23 29.43  522        A1TTA2.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Variovorax p... NA              543728     106    155   67%   5e-23 27.00  521        C5CWY2.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Vibrio parah... NA              223926     106    106   53%   8e-23 26.51  544        Q87TH2.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Acidovorax s... NA              232721     105    154   63%   8e-23 28.88  521        A1W4D7.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Vibrio vulni... NA              216895     106    106   53%   8e-23 26.35  544        Q8DDQ1.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Pasteurella ... NA              272843     105    147   66%   9e-23 25.74  527        Q9CKD4.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Vibrio vulni... NA              196600     105    105   53%   1e-22 26.20  544        Q7MQ31.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Shewanella s... NA              60481      105    151   63%   1e-22 25.24  549        Q0HZP9.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Shewanella o... NA              211586     105    150   63%   2e-22 25.24  549        Q8E9R5.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Shewanella s... NA              60480      104    151   63%   2e-22 24.92  549        Q0HE99.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Shewanella s... NA              94122      104    148   63%   3e-22 24.92  549        A0L1M6.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Shewanella h... NA              458817     103    147   63%   4e-22 27.19  549        B0TJ18.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Paraburkhold... NA              266265     103    147   74%   5e-22 28.35  525        Q145N7.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Photorhabdus... NA              243265     103    103   50%   5e-22 25.88  545        Q7MZ83.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Delftia acid... NA              398578     103    103   50%   7e-22 28.21  521        A9BP42.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Shewanella l... NA              323850     102    146   63%   1e-21 27.19  549        A3QIE3.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Burkholderia... NA              320388     101    149   63%   2e-21 28.84  525        A1V750.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Paraburkhold... NA              398527     101    148   63%   3e-21 28.84  525        B2SX38.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Shewanella p... NA              398579     101    144   63%   3e-21 26.25  549        A8H968.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Shewanella s... NA              351745     100    148   72%   4e-21 24.92  549        A1RP80.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Paraburkhold... NA              391038     100    147   74%   4e-21 26.99  527        B2JCV1.1         
+RecName: Full=Uncharacterized protein sll0095 [Synechocystis s... Synechocysti... NA              1111708    100    100   62%   8e-21 25.38  567        Q55884.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Shewanella p... NA              225849     99.8   145   67%   9e-21 26.56  549        B8CI04.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Citrobacter ... NA              290338     99.8   99.8  50%   9e-21 24.38  546        A8ACY4.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Shewanella a... NA              326297     99.4   142   63%   1e-20 24.61  549        A1SAK0.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Salmonella e... NA              550537     99.0   99.0  50%   1e-20 25.00  546        B5QW75.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Salmonella e... NA              1016998    99.0   99.0  50%   1e-20 25.00  546        A9MY99.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Salmonella e... NA              550538     99.0   99.0  50%   2e-20 25.00  546        B5RFM6.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Providencia ... NA              588        98.6   98.6  50%   2e-20 25.32  544        O07443.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Candidatus B... NA              291272     98.6   98.6  53%   2e-20 23.49  546        Q491V8.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Histophilus ... NA              205914     98.2   140   63%   2e-20 25.08  544        Q0I208.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Yersinia pes... NA              386656     98.2   98.2  50%   3e-20 26.27  543        A4TR37.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Serratia pro... NA              399741     97.8   97.8  53%   4e-20 25.67  543        A8G8C0.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Shewanella w... NA              392500     97.4   143   63%   5e-20 25.87  549        B1KR05.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Aliivibrio s... NA              316275     97.1   97.1  50%   6e-20 23.49  543        B6EHA6.1         
+RecName: Full=Probable protein kinase UbiB; AltName:...           Yersinia ent... NA              393305     97.1   97.1  50%   7e-20 26.27  543        A1JIF4.1         
+
+Alignments:
+
+>RecName: Full=Uncharacterized aarF domain-containing protein kinase 2 [Homo sapiens]
+Sequence ID: Q7Z695.1 Length: 626
+Range 1: 1 to 626
+
+Score:1270 bits(3286), Expect:0.0, 
+Method:Compositional matrix adjust., 
+Identities:626/626(100%), Positives:626/626(100%), Gaps:0/626(0%)
+
+Query  1    MVAPWRVSVRVCLSHLRCFELRQGLSLLRPSECPRDARLCWLLLGTLPKVVSLCGDVGEG  60
+            MVAPWRVSVRVCLSHLRCFELRQGLSLLRPSECPRDARLCWLLLGTLPKVVSLCGDVGEG
+Sbjct  1    MVAPWRVSVRVCLSHLRCFELRQGLSLLRPSECPRDARLCWLLLGTLPKVVSLCGDVGEG  60
+
+Query  61   APDVLSRRRVRCSGAAGAGPAESLPRAGPLGGVFLHLRLWLRAGALLVKFFPLLLLYPLT  120
+            APDVLSRRRVRCSGAAGAGPAESLPRAGPLGGVFLHLRLWLRAGALLVKFFPLLLLYPLT
+Sbjct  61   APDVLSRRRVRCSGAAGAGPAESLPRAGPLGGVFLHLRLWLRAGALLVKFFPLLLLYPLT  120
+
+Query  121  YLAPSVSTLWLHLLLKATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWT  180
+            YLAPSVSTLWLHLLLKATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWT
+Sbjct  121  YLAPSVSTLWLHLLLKATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWT  180
+
+Query  181  HTERFLRQAFGDDWGSILSFENREPVGSGCVAQVYKAYANTAFLETDSVQRLGRASCLPP  240
+            HTERFLRQAFGDDWGSILSFENREPVGSGCVAQVYKAYANTAFLETDSVQRLGRASCLPP
+Sbjct  181  HTERFLRQAFGDDWGSILSFENREPVGSGCVAQVYKAYANTAFLETDSVQRLGRASCLPP  240
+
+Query  241  FSHTGAVGGLRELFGYLGNGRKPPENLADQSFLERLLLPKADLVGSNAGVSRAQVPGHQP  300
+            FSHTGAVGGLRELFGYLGNGRKPPENLADQSFLERLLLPKADLVGSNAGVSRAQVPGHQP
+Sbjct  241  FSHTGAVGGLRELFGYLGNGRKPPENLADQSFLERLLLPKADLVGSNAGVSRAQVPGHQP  300
+
+Query  301  EATNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQ  360
+            EATNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQ
+Sbjct  301  EATNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQ  360
+
+Query  361  IDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQAGIPVDL  420
+            IDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQAGIPVDL
+Sbjct  361  IDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQAGIPVDL  420
+
+Query  421  KRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAV  480
+            KRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAV
+Sbjct  421  KRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAV  480
+
+Query  481  PSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVE  540
+            PSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVE
+Sbjct  481  PSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVE  540
+
+Query  541  GFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGL  600
+            GFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGL
+Sbjct  541  GFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGL  600
+
+Query  601  GRSLDPKLDILEAARPFLLTGPVCPP  626
+            GRSLDPKLDILEAARPFLLTGPVCPP
+Sbjct  601  GRSLDPKLDILEAARPFLLTGPVCPP  626
+
+
+
+
+>RecName: Full=Uncharacterized aarF domain-containing protein kinase 2 [Mus musculus]
+Sequence ID: Q6NSR3.1 Length: 617
+Range 1: 1 to 613
+
+Score:920 bits(2378), Expect:0.0, 
+Method:Compositional matrix adjust., 
+Identities:465/622(75%), Positives:513/622(82%), Gaps:9/622(1%)
+
+Query  1    MVAPWRVSVRVCLSHLRCFELRQGLSLLRPSECPRDARLCWLLLGTLPKVVSLCGDVGEG  60
+            MV PWR+SVRVCLSHLRCFE R+ L   RP  C R+ARLCW LLGTLPK++S  G VGEG
+Sbjct  1    MVTPWRLSVRVCLSHLRCFEFRKELGHSRPLGCSRNARLCWFLLGTLPKLISAHGSVGEG  60
+
+Query  61   APDVLSRRRVRCSGAAGAGPAESLPRAGPLGGVFLHLRLWLRAGALLVKFFPLLLLYPLT  120
+            AP  L +R+   S  A  G  E + + GPL  V L LRL LRAG LL KFFPLL LYPLT
+Sbjct  61   APGSLCQRKTHWSDLAENGLVEKVAQEGPLARVLLCLRLGLRAGVLLAKFFPLLFLYPLT  120
+
+Query  121  YLAPSVSTLWLHLLLKATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWT  180
+            YLAP +STLWLHLL KATETSGPTYIKLGQWASTRRDLFSEAFC QFSKLHV+VTPHPW 
+Sbjct  121  YLAPGLSTLWLHLLFKATETSGPTYIKLGQWASTRRDLFSEAFCTQFSKLHVQVTPHPWA  180
+
+Query  181  HTERFLRQAFGDDWGSILSFENREPVGSGCVAQVYKAYANTAFLETDSVQRLGRASCLPP  240
+             TE  L+QAFG+DWGS+L FE REPVGSGCVAQVYKA+A+ + LE D + RLG  S    
+Sbjct  181  RTEYLLQQAFGEDWGSLLFFETREPVGSGCVAQVYKAFASISLLEEDRIWRLGELSA---  237
+
+Query  241  FSHTGAVGGLRELFGYLGNGRKPPENLADQSFLERLLLPKADLVGSNAGVSRAQVPGHQP  300
+               T AV   RE F      RKP ENLAD++FLE+LLLPKADL GS  GVS  Q P H P
+Sbjct  238  -PGTRAVVMQREPFM---KDRKPSENLADEAFLEKLLLPKADLGGSEVGVS--QAPWHLP  291
+
+Query  301  EATNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQ  360
+            ++ +LI VAVKVLHPGLL+QV MDLLLMKIGS+ LG+LPG+KWLSLPEIVEEFEKLMVQQ
+Sbjct  292  KSDHLIPVAVKVLHPGLLSQVSMDLLLMKIGSKALGLLPGVKWLSLPEIVEEFEKLMVQQ  351
+
+Query  361  IDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQAGIPVDL  420
+             DLRYEAQNLEHFQ NF+++ +VKFPTPLRP +TR++LVETYEESVPVSSYQQAGIP DL
+Sbjct  352  TDLRYEAQNLEHFQHNFQDMASVKFPTPLRPLITRDILVETYEESVPVSSYQQAGIPTDL  411
+
+Query  421  KRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAV  480
+            KRKIA+LGINMLLKMIFVDNFVH DLHPGNILVQGA+G+S S E Q QQ ++CDTLV  +
+Sbjct  412  KRKIAQLGINMLLKMIFVDNFVHGDLHPGNILVQGADGVSPSLEMQQQQVNVCDTLVATI  471
+
+Query  481  PSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVE  540
+              +LCPLRLVLLDAGIVA+LQA DLRNFRAVF AVVMGQG RVAEL+LHHA+A+ECRDVE
+Sbjct  472  APALCPLRLVLLDAGIVAKLQASDLRNFRAVFQAVVMGQGHRVAELMLHHAQANECRDVE  531
+
+Query  541  GFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGL  600
+             FK EMA LVTQARKN +TLEKLHVSSLLSSVFKLLMTHKVKLESNFASIV AIMVLEGL
+Sbjct  532  RFKAEMATLVTQARKNIVTLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVVAIMVLEGL  591
+
+Query  601  GRSLDPKLDILEAARPFLLTGP  622
+            GRSLDP LDILEAA+PFL  GP
+Sbjct  592  GRSLDPTLDILEAAKPFLFKGP  613
+
+
+
+
+>RecName: Full=ABC1 family protein C21C3.03, mitochondrial; Flags: Precursor [Schizosaccharomyces pombe 972h-]
+Sequence ID: Q9P7M0.2 Length: 692
+Range 1: 145 to 642
+
+Score:261 bits(666), Expect:9e-77, 
+Method:Compositional matrix adjust., 
+Identities:169/560(30%), Positives:282/560(50%), Gaps:93/560(16%)
+
+Query  90   LGGVFLHLRLWLRAGALLVKFFPLLLLYP---------LTYLAPSVSTLWLHLLLKATET  140
+             G +     + LR+  L + F P+++  P         L  L+    ++WL  L+   E 
+Sbjct  145  FGKIKQFFNILLRSFNLFIIFSPIIITLPFIALISFLHLRSLSSLTVSIWLRFLVTQLER  204
+
+Query  141  SGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFG-DDWGSILS  199
+            +G T+IKLGQWA++R DLF  AFC   SKLH  VTPH   +T+  + + +  +    I  
+Sbjct  205  AGATFIKLGQWAASRTDLFPPAFCKTLSKLHSHVTPHSLAYTQSVICKTYKVESIEEIFV  264
+
+Query  200  FENREPVGSGCVAQVYKAYANTAFLETDSVQRLGRASCLPPFSHTGAVGGLRELFGYLGN  259
+              N  P+G G +AQVY A    A  + D+            F+      G R+       
+Sbjct  265  NFNPIPIGVGAIAQVYTATIKKAATQQDN----------SYFTSMLQSIGFRQ-------  307
+
+Query  260  GRKPPENLADQSFLERLLLPKADLVGSNAGVSRAQVPGHQPEATNLISVAVKVLHPGLLA  319
+                 +N++D                  A V++               VA+KVLHP +  
+Sbjct  308  -----KNISD------------------APVTQ--------------DVAIKVLHPNVEK  330
+
+Query  320  QVHMDLLLMKIGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQIDLRYEAQNLEHFQVNFRN  379
+             + +DL ++   ++++ ++P +KWLSLP+ V+ F  ++ QQ++L YEA +L  F++NFR 
+Sbjct  331  YISLDLQILGFFAKLINLVPSMKWLSLPDEVKVFGAMLNQQLNLHYEALHLNQFRLNFRG  390
+
+Query  380  VKAVKFPTPLRPFVTREVLVETYEESVPVSSY-QQAGIPVDLKRKIARLGINMLLKMIFV  438
+             + V+FP P   + T ++L+E Y   +P+S++ +    P +  + +A  G N L +M+ V
+Sbjct  391  NRYVEFPAPYDDYTTNQILLEDYMPGIPLSAFLKHKSGPFN--KLLANTGNNALFQMLIV  448
+
+Query  439  DNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVPSSLCPLR----------  488
+            DNF HADLHPGN+LV+   G+  +     Q  +I D++   +  S C             
+Sbjct  449  DNFTHADLHPGNVLVKFYKGIPKTIFN--QDNEINDSIYKIL--STCSTEEWDSAMEELN  504
+
+Query  489  -------LVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASE---CRD  538
+                   LV LDAG+V +L   D +NF  +F AV+   G     L++  +R +E    +D
+Sbjct  505  ILGYRPTLVFLDAGLVTKLSTQDQKNFLDLFQAVLTFHGYEAGLLMVERSRQTERVINKD  564
+
+Query  539  VEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLE  598
+            +  F  +M  L+ + +K+T++L+ L + ++L  V  +   H V++E+NFA+ V +I+++E
+Sbjct  565  I--FALKMEHLLNEIQKSTLSLKSLQIGTILQEVMTMAREHHVRIEANFANTVLSILLVE  622
+
+Query  599  GLGRSLDPKLDILEAARPFL  618
+            G GR L P++D+L  A P+L
+Sbjct  623  GAGRQLYPEMDLLSNATPYL  642
+
+
+
+
+>RecName: Full=ABC1 family protein YPL109C, mitochondrial; Flags: Precursor [Saccharomyces cerevisiae S288C]
+Sequence ID: Q02981.2 Length: 657
+Range 1: 273 to 603
+
+Score:205 bits(522), Expect:1e-56, 
+Method:Compositional matrix adjust., 
+Identities:116/333(35%), Positives:190/333(57%), Gaps:25/333(7%)
+
+Query  309  AVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQIDLRYEAQ  368
+            A+K+LHP + +Q+  DL +MK  +  +  +P ++WLSLP  V++F  LM  Q+DLR EA 
+Sbjct  273  AIKILHPNVRSQIRRDLKIMKFCADAINWIPTMEWLSLPSEVDQFSILMNIQLDLRIEAL  332
+
+Query  369  NLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSY---QQAGIPVDLKRKIA  425
+            NLE F  NF+N   VKFP P  P   R+V+ E +   + +  +   ++    V+L +K++
+Sbjct  333  NLERFNENFKNSIQVKFPKPFLPLSNRDVMFEEHVYGLSMEKFLSTKKQINDVELCKKVS  392
+
+Query  426  RLGINMLLKMIFVDNFVHADLHPGNILVQ-------GANGLSSSQEA------------Q  466
+               ++  L+M+ +D+FVHADLHPGN++++       G N +SS  E+            +
+Sbjct  393  DPFVDAFLQMLILDDFVHADLHPGNVIIRFVKTNKYGTNIISSELESYRITHDLRKKIEE  452
+
+Query  467  LQQADICDTLVVAVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAEL  526
+             Q  D    L  +V ++  P ++  +D GI+ EL   +  NF A+F A+    G R  EL
+Sbjct  453  DQDQDFVGKL-KSVLTNYTP-QICFIDTGIITELNEKNRINFIALFNALARFDGYRAGEL  510
+
+Query  527  ILHHARASECR-DVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLES  585
+            ++  +R  E   D E F  ++  LV + ++ T TL  + +  LL  +  ++ +H V++ES
+Sbjct  511  MIERSRTPETAIDKEVFAFKVEKLVDKVKQRTFTLGTVSIGDLLDQMLSMVRSHHVRMES  570
+
+Query  586  NFASIVFAIMVLEGLGRSLDPKLDILEAARPFL  618
+            +F S+V AI++LEG+GR LDP LD+ E++ P L
+Sbjct  571  DFVSVVVAILLLEGIGRQLDPNLDLFESSLPIL  603
+
+
+
+
+Range 2: 129 to 286
+
+Score:94.4 bits(233), Expect:7e-19, 
+Method:Compositional matrix adjust., 
+Identities:56/158(35%), Positives:78/158(49%), Gaps:16/158(10%)
+
+Query  110  FFPLLLLYPLTYLAPSV------------STLWLHLLLKATETSGPTYIKLGQWASTRRD  157
+            F PLLLLYP+++    +            S +W  LL KA E +GP++IKLGQWA +R D
+Sbjct  129  FLPLLLLYPISWFGHKLKITDTNITETRGSLIWCQLLRKALELAGPSFIKLGQWAGSRTD  188
+
+Query  158  LFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFG-DDWGSILSFENREPVGSGCVAQVYK  216
+            +FS A C +  KLH  VT H  + T   L QA   D         NR P+G G +AQVY 
+Sbjct  189  IFSHALCHELGKLHSNVTAHSLSFTLEKLSQALKVDKIEDAFDEFNRTPIGVGSIAQVYV  248
+
+Query  217  AYANTAFLET-DSVQ--RLGRASCLPPFSHTGAVGGLR  251
+               +  +++  D++Q  + G   C     H      +R
+Sbjct  249  GELSQKYIDKYDNIQIGKDGNRWCAIKILHPNVRSQIR  286
+
+
+
+
+>RecName: Full=Probable serine/threonine-protein kinase abkC [Dictyostelium discoideum]
+Sequence ID: Q55G83.1 Length: 689
+Range 1: 264 to 633
+
+Score:195 bits(495), Expect:1e-52, 
+Method:Compositional matrix adjust., 
+Identities:125/376(33%), Positives:193/376(51%), Gaps:46/376(12%)
+
+Query  288  AGVSRAQVPGHQPEATNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGIKWLSLP  347
+            A  S AQV  H+    +     VKVLHP + + +  D  ++         +P +KWLSLP
+Sbjct  264  ASGSVAQV--HKALTMDGKVAVVKVLHPNVKSNIKRDFFIIYSLIWAFSHIPEMKWLSLP  321
+
+Query  348  EIVEEFEKLMVQQIDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVP  407
+            E + EF K M++Q DL  EA +L  F  NF+    V FP PL P V++EVLVE++E   P
+Sbjct  322  ESILEFGKSMMKQADLELEASHLNRFNSNFKYNSEVIFPKPLYPLVSKEVLVESFEPGSP  381
+
+Query  408  VSSYQQAGIPVDLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGA--NGLSSSQEA  465
+            +  + +     +    +A++G++  ++M+ VDNFVHADLHPGN+LV+ +  +   S    
+Sbjct  382  IMDFIKKNDHHN--PTLAKIGLSAYMQMMLVDNFVHADLHPGNVLVRTSDDDNFKSIDNN  439
+
+Query  466  QLQQA------------------DICDTLVVAVPSSLCPL------------------RL  489
+              ++                    + DT+  +       L                  +L
+Sbjct  440  YFKKYNNDNDQQQQQQYNLPFKRKLYDTIEKSHKKFDSMLGGIQLKSIDFKEHQKSSPKL  499
+
+Query  490  VLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVE--GFKTEMA  547
+            + LD G+V +L   D  +F  +F  +V G G+  AEL++ +AR ++C + E   FK  M 
+Sbjct  500  IFLDVGLVTQLGQQDKDHFIELFTEIVNGNGKEGAELLIRYAREAKCTEEEMYQFKERMG  559
+
+Query  548  MLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLGRSLDPK  607
+             L  Q + +   L ++HV   +S +  L+  + VK+ESNFA++V   +VLEGLG+ LDP 
+Sbjct  560  TLFNQVQNS--KLSEVHVGQFMSEILGLVREYHVKIESNFATLVMGTIVLEGLGKQLDPS  617
+
+Query  608  LDILEAARPFLLTGPV  623
+            L +L+AA PFLL   V
+Sbjct  618  LGLLKAAIPFLLKSQV  633
+
+
+
+
+Range 2: 154 to 274
+
+Score:79.3 bits(194), Expect:4e-14, 
+Method:Compositional matrix adjust., 
+Identities:43/122(35%), Positives:67/122(54%), Gaps:2/122(1%)
+
+Query  97   LRLWLRAGALLVKFFPLLLLYPLTYLAPSVSTLWLHLLLKATETSGPTYIKLGQWASTRR  156
+            +++ +R   L +   P +L +P  ++ P V  LW  LLL+  + SG  +IK GQW STR 
+Sbjct  154  VKIGIRVLELGLILLPSVLTFPCCFI-PGVKELWWQLLLETIQFSGTCWIKFGQWISTRP  212
+
+Query  157  DLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAF-GDDWGSILSFENREPVGSGCVAQVY  215
+            DLF +    +FS+LH +   H +  T   +  +F G     +  + + EP+ SG VAQV+
+Sbjct  213  DLFPDLLIEKFSQLHSQCPSHSFQFTNESIENSFNGKSIKDLFLWFDEEPMASGSVAQVH  272
+
+Query  216  KA  217
+            KA
+Sbjct  273  KA  274
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Chromobacterium violaceum ATCC 12472]
+Sequence ID: Q7NZD1.1 Length: 508
+Range 1: 125 to 427
+
+Score:118 bits(295), Expect:7e-27, 
+Method:Compositional matrix adjust., 
+Identities:98/338(29%), Positives:148/338(43%), Gaps:42/338(12%)
+
+Query  288  AGVSRAQVPG---HQPEATNLISVAVKVLHPGLLAQVHMDLLLMK-IGSRVLGVLPGIKW  343
+            A  S AQV      QP+      VAVKVL PG+L  +  DL LM+ +   V  +    K 
+Sbjct  125  ASASVAQVHKAWLRQPDGGRGREVAVKVLRPGILPVIEQDLSLMRTLAGWVEKLFADGKR  184
+
+Query  344  LSLPEIVEEFEKLMVQQIDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYE  403
+            L   E+V EF+K +  ++D+ +EA N    + NF+    +  P     + +REVL   + 
+Sbjct  185  LKPREVVAEFDKYLHDELDMMHEAANASQLRRNFKGSDMLIVPEVFYDYSSREVLTLEWM  244
+
+Query  404  ESVPVSSYQ---QAGIPVDLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLS  460
+              +PV   +   +AG  VDL+ K++R G+ +    +F   F HAD+HPGNI V  A+G  
+Sbjct  245  HGIPVGQIERLREAG--VDLQ-KLSRFGVEIFFTQVFRHGFFHADMHPGNIFV-AADG--  298
+
+Query  461  SSQEAQLQQADICDTLVVAVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQG  520
+                                       R + LD GIV  L   D       F+A      
+Sbjct  299  ---------------------------RYIALDFGIVGSLTDTDKHYLAVNFLAFFNRDY  331
+
+Query  521  QRVAELILHHARASECRDVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHK  580
+             RVA    H       RD    + E A+           L ++    +L  +F+      
+Sbjct  332  HRVA--TAHIESGWVPRDTRAEELEAAVRTVCEPIFEKPLSEISFGMVLLRLFETSRRFN  389
+
+Query  581  VKLESNFASIVFAIMVLEGLGRSLDPKLDILEAARPFL  618
+            V+++     +   ++ +EGLGR LDP+LD+ + A+PFL
+Sbjct  390  VEIQPQLVLLQKTLLNIEGLGRQLDPELDLWDTAKPFL  427
+
+
+
+
+Range 2: 55 to 136
+
+Score:48.9 bits(115), Expect:1e-04, 
+Method:Compositional matrix adjust., 
+Identities:27/82(33%), Positives:42/82(51%), Gaps:0/82(0%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGS  196
+            A E+ GP ++K GQ  STRRDL    +  + + L  RV P       + + ++ G     
+Sbjct  55   ALESLGPIFVKFGQVLSTRRDLLPPEYADELALLQDRVPPFDGDIARQVVERSLGRKVEE  114
+
+Query  197  ILSFENREPVGSGCVAQVYKAY  218
+            +    + +PV S  VAQV+KA+
+Sbjct  115  LFVDFDLKPVASASVAQVHKAW  136
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Neisseria meningitidis MC58]
+Sequence ID: Q9K0N0.1 Length: 503
+Range 1: 127 to 434
+
+Score:116 bits(291), Expect:2e-26, 
+Method:Compositional matrix adjust., 
+Identities:100/343(29%), Positives:147/343(42%), Gaps:40/343(11%)
+
+Query  288  AGVSRAQVPGHQPEATNLISVAVKVLHPGLLAQVHMDLLLMKIGS-RVLGVLPGIKWLSL  346
+            A  S AQV  H+    +   VAVKVL P LL  +  DL LM+ G+  V  +    K L  
+Sbjct  127  ASASIAQV--HKARLHSGEQVAVKVLRPNLLPVIEQDLSLMRFGAGWVERLFADGKRLKP  184
+
+Query  347  PEIVEEFEKLMVQQIDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESV  406
+             E+V EF+K +  ++DL  EA N      NF+N   +  P     + T +VL   + +  
+Sbjct  185  REVVAEFDKYLHDELDLMREAANASQLGRNFQNSDMLIVPKVFYDYCTSDVLTIEWMDGT  244
+
+Query  407  PVSSYQQ-AGIPVDLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEA  465
+            PVS   +     +DL  K+A  G+ +    +F D F HAD+HPGNILV   N        
+Sbjct  245  PVSDIAKLKADGIDL-HKLADYGVEIFFTQVFRDGFFHADMHPGNILVAADN--------  295
+
+Query  466  QLQQADICDTLVVAVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAE  525
+                                  R + LD GIV  L   D R     F+A      +RVA 
+Sbjct  296  ----------------------RYIALDFGIVGTLTDYDKRYLAINFLAFFNRDYRRVA-  332
+
+Query  526  LILHHARASECRDVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLES  585
+               H        D    + E A+           + ++    +L  +F++     V+++ 
+Sbjct  333  -TAHIESGWVPADTRAEELEAAVRAVCEPVFNKPISQISFGLVLMRLFEVSRRFNVEIQP  391
+
+Query  586  NFASIVFAIMVLEGLGRSLDPKLDILEAARPFL---LTGPVCP  625
+                +   ++ +EGLGR LDP LD+ + A+PFL   + G V P
+Sbjct  392  QLVLLQKTLLNIEGLGRQLDPDLDLWKTAKPFLVKWMNGQVGP  434
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Neisseria meningitidis Z2491]
+Sequence ID: Q9JVQ5.1 Length: 503
+Range 1: 127 to 434
+
+Score:112 bits(280), Expect:5e-25, 
+Method:Compositional matrix adjust., 
+Identities:98/343(29%), Positives:146/343(42%), Gaps:40/343(11%)
+
+Query  288  AGVSRAQVPGHQPEATNLISVAVKVLHPGLLAQVHMDLLLMKIGSR-VLGVLPGIKWLSL  346
+            A  S AQV  H+    +   VAVKVL P LL  +  DL LM+ G+  V  +    + L  
+Sbjct  127  ASASIAQV--HKARLHSGERVAVKVLRPNLLPLIEQDLSLMRFGAAWVERLFSDGRRLKP  184
+
+Query  347  PEIVEEFEKLMVQQIDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESV  406
+             E+V EF+K +  ++DL  EA N      NF N   +  P     + T +VL   + +  
+Sbjct  185  LEVVAEFDKYLHDELDLMREAANAGQLGRNFHNSNMLIVPKVFYDYCTSDVLTIEWMDGT  244
+
+Query  407  PVSSYQQ-AGIPVDLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEA  465
+            PV+   +     +DL  K+A  G+ +    +F D F HAD+HPGNILV   N        
+Sbjct  245  PVADIAKLKADGIDL-HKLADYGVEIFFTQVFRDGFFHADMHPGNILVAADN--------  295
+
+Query  466  QLQQADICDTLVVAVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAE  525
+                                  R + LD GIV  L   D R     F+A      +RVA 
+Sbjct  296  ----------------------RYIALDFGIVGTLTDYDKRYLAINFLAFFNRDYRRVA-  332
+
+Query  526  LILHHARASECRDVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLES  585
+               H        D    + E A+           + ++    +L  +F++     V+++ 
+Sbjct  333  -TAHIESGWVPADTRAEELEAAVRAVCEPVFNKPISQISFGLVLMRLFEVSRRFNVEIQP  391
+
+Query  586  NFASIVFAIMVLEGLGRSLDPKLDILEAARPFL---LTGPVCP  625
+                +   ++ +EGLGR LDP LD+ + A+PFL   + G V P
+Sbjct  392  QLVLLQKTLLNIEGLGRQLDPDLDLWKTAKPFLVKWMNGQVGP  434
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Leptothrix cholodnii SP-6]
+Sequence ID: B1XWR5.1 Length: 522
+Range 1: 143 to 427
+
+Score:110 bits(276), Expect:2e-24, 
+Method:Compositional matrix adjust., 
+Identities:90/316(28%), Positives:144/316(45%), Gaps:35/316(11%)
+
+Query  307  SVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVL-PGIKWLSLPEIVEEFEKLMVQQIDLRY  365
+             VAVKVL P +L  +  DL L+++ +  L  L P  + L   E+V EF+  +  ++DL  
+Sbjct  143  EVAVKVLRPNVLNIIEADLALLRVAAAWLERLSPDGRRLRPREVVAEFDNYLHDELDLGR  202
+
+Query  366  EAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVS---SYQQAGIPVDLKR  422
+            EA N    + N   +  +  P  +    + EVLV      VP+S   + + AGI +    
+Sbjct  203  EAANAAQLRRNMGGLDLIMLPEMIWDLSSAEVLVMERMHGVPISQIETLRAAGIDIP---  259
+
+Query  423  KIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVPS  482
+            K+AR G+ +    +F D F HAD+HPGNI+V  A                        P+
+Sbjct  260  KLARDGVTIFFTQVFRDGFFHADMHPGNIMVSTA------------------------PA  295
+
+Query  483  SLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEGF  542
+            +    R + LD GIV  L + D       F+A      +RVAEL +          V+  
+Sbjct  296  TFG--RYIALDFGIVGTLDSRDKEYLAQNFLAFFRRDYRRVAELHIESGWVPASTRVD--  351
+
+Query  543  KTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLGR  602
+            + E A+           L+ + +  +L  +F+      V+++     +   ++ +EGLGR
+Sbjct  352  ELEGAVRAVCEPHFDRPLKDISLGQVLLRLFQTSRRFNVEIQPQLVLLQKTLLNVEGLGR  411
+
+Query  603  SLDPKLDILEAARPFL  618
+             LDP+LD+ + A+PFL
+Sbjct  412  QLDPELDLWQTAKPFL  427
+
+
+
+
+Range 2: 56 to 134
+
+Score:51.2 bits(121), Expect:2e-05, 
+Method:Compositional matrix adjust., 
+Identities:27/79(34%), Positives:40/79(50%), Gaps:0/79(0%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGS  196
+            A E  GP ++K GQ  STRRDL       + +KL  RV P P   +   + Q+ G     
+Sbjct  56   ALERLGPIFVKFGQVLSTRRDLIPHDIANELAKLQDRVPPFPSDVSRAAVVQSLGRPIEE  115
+
+Query  197  ILSFENREPVGSGCVAQVY  215
+            + +  + +PV S  +AQV+
+Sbjct  116  VFASFDADPVASASIAQVH  134
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Ralstonia pseudosolanacearum GMI1000]
+Sequence ID: Q8Y275.1 Length: 525
+Range 1: 147 to 431
+
+Score:110 bits(274), Expect:4e-24, 
+Method:Compositional matrix adjust., 
+Identities:96/316(30%), Positives:140/316(44%), Gaps:35/316(11%)
+
+Query  307  SVAVKVLHPGLLAQVHMDLLLMK-IGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQIDLRY  365
+             VAVKVL PG+L  +  DL LM+ + + +  +    K L   E+V EF+K +  ++DL  
+Sbjct  147  EVAVKVLRPGMLPVIDSDLALMRDVATWMEKLWADGKRLKPREVVAEFDKYLHDELDLMR  206
+
+Query  366  EAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQ---AGIPVDLKR  422
+            EA N    + NF   + +  P     + T EV V      V VS   +   AG+      
+Sbjct  207  EAANASQLRRNFAKSELLLVPEVFWDWCTSEVFVMERMHGVRVSHADELRAAGVDT---H  263
+
+Query  423  KIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVPS  482
+            K+AR G+ +    +F D F HAD+HPGNILV  A                        P 
+Sbjct  264  KLARDGVEIFFTQVFRDGFFHADMHPGNILVSVA------------------------PE  299
+
+Query  483  SLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEGF  542
+            SL   R + LD GIV  L   D       F+A       RVA L +    A E   VE  
+Sbjct  300  SLG--RYIALDFGIVGALSEFDKNYLAQNFLAFFQRDYHRVALLHVESGWAPEETRVE--  355
+
+Query  543  KTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLGR  602
+            + E A+           L ++ +  +L  +F+      V+++     +   ++ +EGLGR
+Sbjct  356  ELEGAIRACCEPYFDRPLGEISLGLVLMRLFQTSRRFNVEVQPQLVLLQKTLLNVEGLGR  415
+
+Query  603  SLDPKLDILEAARPFL  618
+             LDP LD+ + A+PFL
+Sbjct  416  QLDPDLDLWKTAKPFL  431
+
+
+
+
+Range 2: 56 to 136
+
+Score:44.7 bits(104), Expect:0.002, 
+Method:Compositional matrix adjust., 
+Identities:26/81(32%), Positives:38/81(46%), Gaps:0/81(0%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGS  196
+            A E  GP ++K GQ  STRRDL       + +KL  RV P         + ++ G    +
+Sbjct  56   ALEQLGPIFVKFGQVLSTRRDLLPPDVADELAKLQDRVPPFDPKIAAAIVERSLGKPLSA  115
+
+Query  197  ILSFENREPVGSGCVAQVYKA  217
+            +    +  PV S  +AQV+ A
+Sbjct  116  LFHRFDHHPVASASIAQVHFA  136
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Vibrio cholerae O395]
+Sequence ID: A5F4G3.1 Length: 544
+Range 1: 144 to 432
+
+Score:107 bits(267), Expect:3e-23, 
+Method:Compositional matrix adjust., 
+Identities:80/317(25%), Positives:141/317(44%), Gaps:29/317(9%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLG-VLPGIKWLSLPEIVEEFEKLMVQQI  361
+            +N   V +KV+ P +  Q+  D+ LM   +R++   LP  + L   E+V E+EK ++ ++
+Sbjct  144  SNGRDVVLKVIRPDIRPQIDADIKLMYRVARIVAKALPEARRLKPVEVVREYEKTLLDEL  203
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQAGIPVDLK  421
+            DLR EA N    + NF N + +  P  L  F    V+V      + VS            
+Sbjct  204  DLRREAANAIQLRRNFENSEELYVPEVLTDFCNETVMVSERIYGIQVSDLAGLHANGTNM  263
+
+Query  422  RKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVP  481
+            + +A  G+++    +F D+F HAD+HPGN+ V                           P
+Sbjct  264  KLLAERGVSVFFTQVFRDSFFHADMHPGNVFVN--------------------------P  297
+
+Query  482  SSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEG  541
+            +     + + LD GIV  L + D R     F+A      +RVA+L +         +V+ 
+Sbjct  298  NHPENPQWIGLDCGIVGTLNSEDKRYLAENFLAFFNRDYRRVAQLHVDSGWVPLDTNVDE  357
+
+Query  542  FKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLG  601
+            F+  + M+        +   ++    +L ++F       ++++     +   ++ +EGLG
+Sbjct  358  FEVAIRMVCEPIFAKPLC--EISFGHVLLNLFNTARRFNMEVQPQLVLLQKTLLYVEGLG  415
+
+Query  602  RSLDPKLDILEAARPFL  618
+            R L P+LD+ + A+PFL
+Sbjct  416  RQLYPQLDLWQTAKPFL  432
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Vibrio cholerae M66-2]
+Sequence ID: C3LPS7.1 Length: 544
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Vibrio cholerae O1 biovar El Tor str. N16961]
+Sequence ID: Q9KVQ4.1 Length: 544 
+Range 1: 144 to 432
+
+Score:107 bits(267), Expect:3e-23, 
+Method:Compositional matrix adjust., 
+Identities:80/317(25%), Positives:141/317(44%), Gaps:29/317(9%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLG-VLPGIKWLSLPEIVEEFEKLMVQQI  361
+            +N   V +KV+ P +  Q+  D+ LM   +R++   LP  + L   E+V E+EK ++ ++
+Sbjct  144  SNGRDVVLKVIRPDIRPQIDADIKLMYRVARIVAKALPEARRLKPVEVVREYEKTLLDEL  203
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQAGIPVDLK  421
+            DLR EA N    + NF N + +  P  L  F    V+V      + VS            
+Sbjct  204  DLRREAANAIQLRRNFENSEELYVPEVLTDFCNETVMVSERIYGIQVSDLAGLHANGTNM  263
+
+Query  422  RKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVP  481
+            + +A  G+++    +F D+F HAD+HPGN+ V                           P
+Sbjct  264  KLLAERGVSVFFTQVFRDSFFHADMHPGNVFVN--------------------------P  297
+
+Query  482  SSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEG  541
+            +     + + LD GIV  L + D R     F+A      +RVA+L +         +V+ 
+Sbjct  298  NHPENPQWIGLDCGIVGTLNSEDKRYLAENFLAFFNRDYRRVAQLHVDSGWVPLDTNVDE  357
+
+Query  542  FKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLG  601
+            F+  + M+        +   ++    +L ++F       ++++     +   ++ +EGLG
+Sbjct  358  FEVAIRMVCEPIFAKPLC--EISFGHVLLNLFNTARRFNMEVQPQLVLLQKTLLYVEGLG  415
+
+Query  602  RSLDPKLDILEAARPFL  618
+            R L P+LD+ + A+PFL
+Sbjct  416  RQLYPQLDLWQTAKPFL  432
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Vibrio campbellii ATCC BAA-1116]
+Sequence ID: A7MTX4.1 Length: 544
+Range 1: 130 to 432
+
+Score:107 bits(267), Expect:3e-23, 
+Method:Compositional matrix adjust., 
+Identities:89/332(27%), Positives:146/332(43%), Gaps:30/332(9%)
+
+Query  288  AGVSRAQVPGHQPEATNLISVAVKVLHPGLLAQVHMDLLLM-KIGSRVLGVLPGIKWLSL  346
+            A  S AQV   + + TN   V +KV+ P +   +  DL LM ++ S V G +P  + L  
+Sbjct  130  ASASIAQVHTARLKDTNQ-EVVLKVIRPDIRPVIDSDLKLMHRMASIVAGAMPEARRLKP  188
+
+Query  347  PEIVEEFEKLMVQQIDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESV  406
+             E+V E+EK ++ ++DLR EA N    + NF   + +  P     F    V+V      +
+Sbjct  189  VEVVREYEKTLLDELDLRREAANAIQLRRNFEGSEELYVPEVFPDFSNETVMVSERIYGI  248
+
+Query  407  PVSSYQQAGIPVDLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQ  466
+             VS  +         + +A  G+++    +F D+F HAD+HPGN+ V+            
+Sbjct  249  QVSDIEGLEANGTNMKLLAERGVSVFFTQVFRDSFFHADMHPGNVFVK------------  296
+
+Query  467  LQQADICDTLVVAVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAEL  526
+                          P        + LD GIV  L + D R     F+A      +RVAEL
+Sbjct  297  --------------PEHPENPMWIGLDCGIVGTLNSEDKRYLAENFLAFFNRDYRRVAEL  342
+
+Query  527  ILHHARASECRDVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESN  586
+             +         +V+ F  E A+ +         L ++    +L ++F       ++++  
+Sbjct  343  HVDSGWVPADTNVDEF--EFAIRIVCEPIFAKPLCEISFGHVLLNLFNTARRFNMEVQPQ  400
+
+Query  587  FASIVFAIMVLEGLGRSLDPKLDILEAARPFL  618
+               +   ++ +EGLGR L P+LD+ E A+PFL
+Sbjct  401  LVLLQKTLLYVEGLGRQLYPQLDLWETAKPFL  432
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [[Acidovorax] ebreus TPSY]
+Sequence ID: B9ME24.1 Length: 521
+Range 1: 147 to 431
+
+Score:106 bits(265), Expect:5e-23, 
+Method:Compositional matrix adjust., 
+Identities:93/322(29%), Positives:142/322(44%), Gaps:47/322(14%)
+
+Query  307  SVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGI-KWLSLPEIVEEFEKLMVQQIDLRY  365
+             VAVKVL PG+L  +  DL LM++ +  +  L    K L   E+V EF+  +  ++DL  
+Sbjct  147  EVAVKVLRPGMLPVIDKDLALMRMMAGWVESLSADGKRLKPREVVAEFDNYLHDELDLVR  206
+
+Query  366  EAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQ---AGIPVDLKR  422
+            EA N    + N + +  V  P     F   EVLV    + VP++  ++   AG+ +    
+Sbjct  207  EAANAAQLRRNMQGLDLVLIPEVFWDFCHAEVLVMERMKGVPINQVERLRSAGVDIP---  263
+
+Query  423  KIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVPS  482
+            K+AR G+ +    +F D F HAD+HPGNI V  A                        P 
+Sbjct  264  KLARDGVTIFFTQVFRDGFFHADMHPGNIQVSLA------------------------PE  299
+
+Query  483  SLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILH------HARASEC  536
+            +    R + LD GIV  L   D       F A      +RVAEL +       H R +E 
+Sbjct  300  TFG--RYISLDFGIVGTLTEFDKEYLAQNFTAFFRRDYKRVAELHIESGWVPAHTRVNEL  357
+
+Query  537  RDVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMV  596
+                    E A+           L+++ +  +L  +F+     +V+++     +   ++ 
+Sbjct  358  --------EAAIRTVCEPYFDRPLKEISLGMVLLRLFQTSRRFQVEIQPQLVLLQKTLLN  409
+
+Query  597  LEGLGRSLDPKLDILEAARPFL  618
+            +EGLGR LDP LD+   A+PFL
+Sbjct  410  IEGLGRQLDPDLDLWSTAKPFL  431
+
+
+
+
+Range 2: 53 to 136
+
+Score:48.5 bits(114), Expect:1e-04, 
+Method:Compositional matrix adjust., 
+Identities:29/84(35%), Positives:42/84(50%), Gaps:0/84(0%)
+
+Query  134  LLKATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDD  193
+            L +A E+ GP ++K GQ  STRRDL       + + L  RV P         + +AF   
+Sbjct  53   LREALESLGPIFVKFGQVLSTRRDLMPPDIADELALLQDRVPPFDPDVAIATIERAFRRP  112
+
+Query  194  WGSILSFENREPVGSGCVAQVYKA  217
+             G +    +R+PV S  +AQV+ A
+Sbjct  113  IGEVFVSFDRQPVASASIAQVHFA  136
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Paracidovorax citrulli AAC00-1]
+Sequence ID: A1TTA2.1 Length: 522
+Range 1: 147 to 431
+
+Score:106 bits(264), Expect:5e-23, 
+Method:Compositional matrix adjust., 
+Identities:93/316(29%), Positives:140/316(44%), Gaps:35/316(11%)
+
+Query  307  SVAVKVLHPGLLAQVHMDLLLMK-IGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQIDLRY  365
+             VAVKVL PG+L  +  DL LM+ +   V  +    K L   ++V EF+  +  ++DL  
+Sbjct  147  EVAVKVLRPGMLPVIDNDLGLMRAMAGWVESLSADGKRLKPRQVVAEFDNYLHDELDLIR  206
+
+Query  366  EAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQ---AGIPVDLKR  422
+            EA N    + N   +  V+ P  L  F   EVLV    + VP+S  ++   AG+ +   R
+Sbjct  207  EAANAAQLRRNMERLGLVRIPEILWDFCHPEVLVMERMKGVPISQIERLRAAGVDI---R  263
+
+Query  423  KIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVPS  482
+            ++AR G+ +    +F D F HAD+HPGNI V                           P 
+Sbjct  264  QLARDGVTIFFTQVFRDGFFHADMHPGNIQVS------------------------LEPG  299
+
+Query  483  SLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEGF  542
+            S    R + LD GIV  L   D       F A      +RVAE  LH        D    
+Sbjct  300  SFG--RYISLDFGIVGSLTEFDKEYLAQNFTAFFRRDYKRVAE--LHVESGWVPADTRIN  355
+
+Query  543  KTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLGR  602
+            + E A+           L+++ +  +L  +F+      V+++     +   ++ +EGLGR
+Sbjct  356  ELESAIRAVCEPYFDRPLKEISLGMVLMRLFQTSRRFHVEIQPQLVLLQKTLLNIEGLGR  415
+
+Query  603  SLDPKLDILEAARPFL  618
+             LDP+LD+   A+PFL
+Sbjct  416  QLDPELDLWSTAKPFL  431
+
+
+
+
+Range 2: 53 to 244
+
+Score:47.0 bits(110), Expect:4e-04, 
+Method:Compositional matrix adjust., 
+Identities:48/197(24%), Positives:81/197(41%), Gaps:12/197(6%)
+
+Query  134  LLKATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDD  193
+            L +A E  GP ++K GQ  STRRDL       + + L  RV P         + +AF   
+Sbjct  53   LREALERLGPIFVKFGQVLSTRRDLLPPDIANELALLQDRVPPFDPDVAVATIERAFRRP  112
+
+Query  194  WGSILSFENREPVGSGCVAQVYKAYANTAF-LETDSVQRLGRASCLPPFSHTGAVGGLRE  252
+             G +     R PV S  +AQV+ A       +E +   ++ R   LP   +   +G +R 
+Sbjct  113  VGEVFVSFERVPVASASIAQVHFAIVRDRHGVEREVAVKVLRPGMLPVIDND--LGLMRA  170
+
+Query  253  LFGYL------GNGRKPPENLADQSFLERLLLPKADLVGSNAGVSRAQVPGHQPEATNLI  306
+            + G++      G   KP + +A+    +  L  + DL+   A  ++ +    +     + 
+Sbjct  171  MAGWVESLSADGKRLKPRQVVAE---FDNYLHDELDLIREAANAAQLRRNMERLGLVRIP  227
+
+Query  307  SVAVKVLHPGLLAQVHM  323
+             +     HP +L    M
+Sbjct  228  EILWDFCHPEVLVMERM  244
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Variovorax paradoxus S110]
+Sequence ID: C5CWY2.1 Length: 521
+Range 1: 126 to 431
+
+Score:106 bits(264), Expect:5e-23, 
+Method:Compositional matrix adjust., 
+Identities:91/337(27%), Positives:149/337(44%), Gaps:35/337(10%)
+
+Query  286  SNAGVSRAQVPGHQPEATNLISVAVKVLHPGLLAQVHMDLLLMKI-GSRVLGVLPGIKWL  344
+            ++A +++      + +   +  VAVKVL P +   +  DL LM +    V  + P  K L
+Sbjct  126  ASASIAQVHFATIRTDEGEVREVAVKVLRPSMRGVIEKDLALMAMMAGWVEKLSPDGKRL  185
+
+Query  345  SLPEIVEEFEKLMVQQIDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEE  404
+               E+V EF+K +  ++DL  EA N    + N  +++ V  P     F   EV+V     
+Sbjct  186  KPREVVGEFDKYLHDELDLVREAANAAQLRRNMASLELVLIPEMFWDFCHPEVIVMERMN  245
+
+Query  405  SVPVSSYQQ---AGIPVDLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSS  461
+             VP++   +   AG+ +    K+AR G+ +    +F D F HAD+HPGNI V  A     
+Sbjct  246  GVPIAQLDRLRAAGVDIP---KLARDGVTIFFTQVFRDGFFHADMHPGNIQVSLA-----  297
+
+Query  462  SQEAQLQQADICDTLVVAVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQ  521
+                               P +    R + LD GI+  L   D       F+A      +
+Sbjct  298  -------------------PETFG--RYISLDFGIIGTLTESDKEYLAQNFVAFFRRDYK  336
+
+Query  522  RVAELILHHARASECRDVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKV  581
+            RVAEL L      E   ++  + E A+           L+++ +  +L  +F+      V
+Sbjct  337  RVAELHLESGWVPEGTRID--ELEGAIRTVCEPYFDRPLKEISLGMVLMRLFQTSRRFHV  394
+
+Query  582  KLESNFASIVFAIMVLEGLGRSLDPKLDILEAARPFL  618
+            +++     +   ++ +EGLGR LDP+LD+   A+PFL
+Sbjct  395  EIQPQLVLLQKTLLNIEGLGRQLDPELDLWHTAKPFL  431
+
+
+
+
+Range 2: 53 to 140
+
+Score:48.9 bits(115), Expect:9e-05, 
+Method:Compositional matrix adjust., 
+Identities:29/88(33%), Positives:41/88(46%), Gaps:0/88(0%)
+
+Query  134  LLKATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDD  193
+            L +A E  GP ++K GQ  STRRDL       + + L  RV P P       + +AF   
+Sbjct  53   LREALERLGPIFVKFGQVLSTRRDLLPPDIADELAFLQDRVPPFPSAVAIATIERAFRRP  112
+
+Query  194  WGSILSFENREPVGSGCVAQVYKAYANT  221
+             G +    +  P+ S  +AQV+ A   T
+Sbjct  113  VGDVFVQFDETPIASASIAQVHFATIRT  140
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Vibrio parahaemolyticus RIMD 2210633]
+Sequence ID: Q87TH2.1 Length: 544
+Range 1: 130 to 432
+
+Score:106 bits(264), Expect:8e-23, 
+Method:Compositional matrix adjust., 
+Identities:88/332(27%), Positives:146/332(43%), Gaps:30/332(9%)
+
+Query  288  AGVSRAQVPGHQPEATNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVL-GVLPGIKWLSL  346
+            A  S AQV   + + TN   V +KV+ P +   +  DL LM   +R++ G +P  + L  
+Sbjct  130  ASASIAQVHTARLKDTNQ-EVVLKVIRPDIRPVIDSDLKLMHRMARIVAGAMPEARRLKP  188
+
+Query  347  PEIVEEFEKLMVQQIDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESV  406
+             E+V E+EK ++ ++DLR EA N    + NF   + +  P     F    V+V      +
+Sbjct  189  VEVVREYEKTLLDELDLRREAANAIQLRRNFEGSEELYVPEVFPDFSNETVMVSERIYGI  248
+
+Query  407  PVSSYQQAGIPVDLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQ  466
+             VS  +         + +A  G+++    +F D+F HAD+HPGN+ V+            
+Sbjct  249  QVSDIEGLEANGTNMKLLAERGVSVFFTQVFRDSFFHADMHPGNVFVK------------  296
+
+Query  467  LQQADICDTLVVAVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAEL  526
+                          P        + LD GIV  L + D R     F+A      +RVAEL
+Sbjct  297  --------------PEHPENPMWIGLDCGIVGTLNSEDKRYLAENFLAFFNRDYRRVAEL  342
+
+Query  527  ILHHARASECRDVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESN  586
+             +         +V+ F  E A+ +         L ++    +L ++F       ++++  
+Sbjct  343  HVDSGWVPADTNVDEF--EFAIRIVCEPIFAKPLCEISFGHVLLNLFNTARRFNMEVQPQ  400
+
+Query  587  FASIVFAIMVLEGLGRSLDPKLDILEAARPFL  618
+               +   ++ +EGLGR L P+LD+ E A+PFL
+Sbjct  401  LVLLQKTLLYVEGLGRQLYPQLDLWETAKPFL  432
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Acidovorax sp. JS42]
+Sequence ID: A1W4D7.1 Length: 521
+Range 1: 147 to 431
+
+Score:105 bits(263), Expect:8e-23, 
+Method:Compositional matrix adjust., 
+Identities:93/322(29%), Positives:141/322(43%), Gaps:47/322(14%)
+
+Query  307  SVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGI-KWLSLPEIVEEFEKLMVQQIDLRY  365
+             VAVKVL PG+L  +  DL LM++ +  +  L    K L   E+V EF+  +  ++DL  
+Sbjct  147  EVAVKVLRPGMLPVIDKDLALMRMMAGWVESLSADGKRLKPREVVAEFDNYLHDELDLVR  206
+
+Query  366  EAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQ---AGIPVDLKR  422
+            EA N    + N + +  V  P     F   EVLV    + VP++   +   AG+ +    
+Sbjct  207  EAANAAQLRRNMQGLDLVLIPEVFWDFCHAEVLVMERMKGVPINQVDRLRSAGVDIP---  263
+
+Query  423  KIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVPS  482
+            K+AR G+ +    +F D F HAD+HPGNI V  A                        P 
+Sbjct  264  KLARDGVTIFFTQVFRDGFFHADMHPGNIQVSLA------------------------PE  299
+
+Query  483  SLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILH------HARASEC  536
+            +    R + LD GIV  L   D       F A      +RVAEL +       H R +E 
+Sbjct  300  TFG--RYISLDFGIVGTLTEFDKEYLAQNFTAFFRRDYKRVAELHIESGWVPAHTRVNEL  357
+
+Query  537  RDVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMV  596
+                    E A+           L+++ +  +L  +F+     +V+++     +   ++ 
+Sbjct  358  --------EAAIRTVCEPYFDRPLKEISLGMVLLRLFQTSRRFQVEIQPQLVLLQKTLLN  409
+
+Query  597  LEGLGRSLDPKLDILEAARPFL  618
+            +EGLGR LDP LD+   A+PFL
+Sbjct  410  IEGLGRQLDPDLDLWSTAKPFL  431
+
+
+
+
+Range 2: 53 to 136
+
+Score:48.9 bits(115), Expect:1e-04, 
+Method:Compositional matrix adjust., 
+Identities:29/84(35%), Positives:42/84(50%), Gaps:0/84(0%)
+
+Query  134  LLKATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDD  193
+            L +A E+ GP ++K GQ  STRRDL       + + L  RV P         + +AF   
+Sbjct  53   LREALESLGPIFVKFGQVLSTRRDLMPPDIADELALLQDRVPPFDPDVAIATIERAFRRP  112
+
+Query  194  WGSILSFENREPVGSGCVAQVYKA  217
+             G +    +R+PV S  +AQV+ A
+Sbjct  113  IGEVFVSFDRQPVASASIAQVHFA  136
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Vibrio vulnificus CMCP6]
+Sequence ID: Q8DDQ1.1 Length: 544
+Range 1: 130 to 432
+
+Score:106 bits(264), Expect:8e-23, 
+Method:Compositional matrix adjust., 
+Identities:88/334(26%), Positives:150/334(44%), Gaps:34/334(10%)
+
+Query  288  AGVSRAQVPGHQPEATNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLG-VLPGIKWLSL  346
+            A  S AQV   + + TN   V +KV+ P +   +  DL LM+  +R++   +P  + L  
+Sbjct  130  ASASIAQVHTAKLKTTNQ-EVVLKVIRPDIRPIIDADLKLMRRMARIVAKAMPEARRLKP  188
+
+Query  347  PEIVEEFEKLMVQQIDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESV  406
+             E+V E+EK ++ ++DLR EA N    + NF + + +  P     F    V+V      +
+Sbjct  189  IEVVREYEKTLLDELDLRREAANAIQLRRNFTDSEELYVPEVYPDFSNETVMVSERIYGI  248
+
+Query  407  PVSSYQQAGIPVD--LKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQE  464
+             VS    AG+  +    + +A  G+++    +F D+F HAD+HPGN+ V           
+Sbjct  249  QVSDI--AGLKANGTNMKLLAERGVSVFFTQVFRDSFFHADMHPGNVFVN----------  296
+
+Query  465  AQLQQADICDTLVVAVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVA  524
+                            P      + + LD GIV  L + D R     F+A      +RVA
+Sbjct  297  ----------------PEHPENPQWIGLDCGIVGTLNSEDKRYLAENFLAFFNRDYRRVA  340
+
+Query  525  ELILHHARASECRDVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLE  584
+            EL +         +++ F  E A+ +         L ++    +L ++F       ++++
+Sbjct  341  ELHVDSGWVPADTNIDEF--EFAIRIVCEPIFAKPLCEISFGHVLLNLFNTARRFNMEVQ  398
+
+Query  585  SNFASIVFAIMVLEGLGRSLDPKLDILEAARPFL  618
+                 +   ++ +EGLGR L P+LD+ E A+PFL
+Sbjct  399  PQLVLLQKTLLYVEGLGRQLYPQLDLWETAKPFL  432
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Pasteurella multocida subsp. multocida str. Pm70]
+Sequence ID: Q9CKD4.1 Length: 527
+Range 1: 132 to 441
+
+Score:105 bits(263), Expect:9e-23, 
+Method:Compositional matrix adjust., 
+Identities:87/338(26%), Positives:147/338(43%), Gaps:32/338(9%)
+
+Query  285  GSNAGVSRAQVPGHQPEATNLIS---VAVKVLHPGLLAQVHMDLLLM-KIGSRVLGVLPG  340
+             S A V  A+   + P   N ++   V +KVL P +   ++ DL LM K+ S +  +   
+Sbjct  132  ASIAQVHTAKFKQNAPHLENRLAGKEVVLKVLRPNIQQMINADLSLMYKVASWIPRIKAE  191
+
+Query  341  IKWLSLPEIVEEFEKLMVQQIDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVE  400
+             + L   E+V E+EK +  ++DLR E  N    + NF N   +  P   + F  + V+V 
+Sbjct  192  GRRLRPVEVVREYEKNLRDELDLRREMANAIQLRANFENSPMLYIPEMYKQFCHQTVIVM  251
+
+Query  401  TYEESVPVSSYQQAGIPVDLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLS  460
+                 +PVS+ ++        + +A  G+ +    +F D+F HAD+HPGNI V  A+   
+Sbjct  252  ERIYGIPVSNIEELHANGTNMKLLAERGVQVFFTQVFRDSFFHADMHPGNIFVNRAHPDD  311
+
+Query  461  SSQEAQLQQADICDTLVVAVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQG  520
+                                       + + +D GIV  L   D R     F+A      
+Sbjct  312  P--------------------------QYIGIDCGIVGRLNDHDKRYLAESFVAFFNRDY  345
+
+Query  521  QRVAELILHHARASECRDVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHK  580
+            +RVAE  +H A     +D      E A            L ++    +L ++F +   + 
+Sbjct  346  RRVAE--MHVASGWTPKDTNIDDFEQAFREVCEPIFAKPLSEISFGHVLLNLFNVAREYN  403
+
+Query  581  VKLESNFASIVFAIMVLEGLGRSLDPKLDILEAARPFL  618
+            ++++     +   ++ +EGLGR L P+LD+ + A+PFL
+Sbjct  404  MEVQPQLVLLQKTLLYIEGLGRQLYPQLDLWDTAKPFL  441
+
+
+
+
+Range 2: 60 to 140
+
+Score:41.6 bits(96), Expect:0.021, 
+Method:Compositional matrix adjust., 
+Identities:26/81(32%), Positives:37/81(45%), Gaps:0/81(0%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGS  196
+            A +  GP +IKLGQ  STRRDLF      + + L  +V P         + +A G    +
+Sbjct  60   ALQELGPVWIKLGQMLSTRRDLFPPDIADELALLQDQVDPFDGKIARAQIEKALGAPLET  119
+
+Query  197  ILSFENREPVGSGCVAQVYKA  217
+                 N   + S  +AQV+ A
+Sbjct  120  WFDEFNETALASASIAQVHTA  140
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Vibrio vulnificus YJ016]
+Sequence ID: Q7MQ31.1 Length: 544
+Range 1: 130 to 432
+
+Score:105 bits(262), Expect:1e-22, 
+Method:Compositional matrix adjust., 
+Identities:87/332(26%), Positives:145/332(43%), Gaps:30/332(9%)
+
+Query  288  AGVSRAQVPGHQPEATNLISVAVKVLHPGLLAQVHMDLLLMK-IGSRVLGVLPGIKWLSL  346
+            A  S AQV   + + TN   V +KV+ P +   +  DL LM+ + S V   +P  + L  
+Sbjct  130  ASASIAQVHTAKLKTTNQ-EVVLKVIRPDIRPIIDADLKLMRRMASIVAKAMPEARRLKP  188
+
+Query  347  PEIVEEFEKLMVQQIDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESV  406
+             E+V E+EK ++ ++DLR EA N    + NF + + +  P     F    V+V      +
+Sbjct  189  IEVVREYEKTLLDELDLRREAANAIQLRRNFTDSEELYVPEVYPDFSNETVMVSERIYGI  248
+
+Query  407  PVSSYQQAGIPVDLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQ  466
+             VS            + +A  G+++    +F D+F HAD+HPGN+ V             
+Sbjct  249  QVSDITGLKANGTNMKLLAERGVSVFFTQVFRDSFFHADMHPGNVFVN------------  296
+
+Query  467  LQQADICDTLVVAVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAEL  526
+                          P      + + LD GIV  L + D R     F+A      +RVAEL
+Sbjct  297  --------------PEHPENPQWIGLDCGIVGTLNSEDKRYLAENFLAFFNRDYRRVAEL  342
+
+Query  527  ILHHARASECRDVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESN  586
+             +         +++ F  E A+ +         L ++    +L ++F       ++++  
+Sbjct  343  HVDSGWVPADTNIDEF--EFAIRIVCEPIFAKPLCEISFGHVLLNLFNTARRFNMEVQPQ  400
+
+Query  587  FASIVFAIMVLEGLGRSLDPKLDILEAARPFL  618
+               +   ++ +EGLGR L P+LD+ E A+PFL
+Sbjct  401  LVLLQKTLLYVEGLGRQLYPQLDLWETAKPFL  432
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Shewanella sp. MR-7]
+Sequence ID: Q0HZP9.1 Length: 549
+Range 1: 144 to 432
+
+Score:105 bits(262), Expect:1e-22, 
+Method:Compositional matrix adjust., 
+Identities:80/317(25%), Positives:140/317(44%), Gaps:29/317(9%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGI-KWLSLPEIVEEFEKLMVQQI  361
+            +N  +V +KVL P + A++  DLLLM   ++V+  L G    L   E++E++   ++ ++
+Sbjct  144  SNGKAVVLKVLRPNVEAKIQADLLLMSQTAKVIDYLLGEGNRLRPSEVIEDYRVTILGEL  203
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQAGIPVDLK  421
+            +L+ EA N    + NF +  A+  P     F    ++V      +PVS            
+Sbjct  204  NLKLEALNAIKLRNNFLDSDALYIPYVYEEFCYPRLMVMERIYGIPVSDIAALKAQGTNF  263
+
+Query  422  RKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVP  481
+            + +A  G+ +    +F DNF HAD+HPGNI +   +  +                     
+Sbjct  264  KLLAERGVELFFTQVFRDNFFHADMHPGNIFISRDHPENPY-------------------  304
+
+Query  482  SSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEG  541
+                    + LD GI+  L   D R     F+A       R+A+L +     SE  D++ 
+Sbjct  305  -------YIGLDCGIMGTLSEVDKRYLAENFLAFFNRDYHRIAQLYIESGWVSEKTDLQA  357
+
+Query  542  FKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLG  601
+            F  E A+ V         L+++    +L  +F+      + ++     +   ++ +EGLG
+Sbjct  358  F--EQAIKVVCEPMFNKPLDEISFGHVLLELFRTARHFDIVVQPQLVLLEKTLLYIEGLG  415
+
+Query  602  RSLDPKLDILEAARPFL  618
+            R L P+LD+ + A+PFL
+Sbjct  416  RQLYPQLDLWQTAKPFL  432
+
+
+
+
+Range 2: 60 to 140
+
+Score:46.2 bits(108), Expect:6e-04, 
+Method:Compositional matrix adjust., 
+Identities:26/81(32%), Positives:38/81(46%), Gaps:0/81(0%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGS  196
+            A +  GP YIKLGQ  STRRDL S+ +  + + L  +V P       + +         S
+Sbjct  60   AMQELGPVYIKLGQMLSTRRDLLSDEWANELAMLQDKVPPFDGALARQAIEAELKAPIES  119
+
+Query  197  ILSFENREPVGSGCVAQVYKA  217
+                 N  P+ S  ++QV+ A
+Sbjct  120  FFDDFNETPLASASISQVHTA  140
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Shewanella oneidensis MR-1]
+Sequence ID: Q8E9R5.1 Length: 549
+Range 1: 144 to 432
+
+Score:105 bits(261), Expect:2e-22, 
+Method:Compositional matrix adjust., 
+Identities:80/317(25%), Positives:139/317(43%), Gaps:29/317(9%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGI-KWLSLPEIVEEFEKLMVQQI  361
+            +N  +V +KVL P +  ++  DLLLM   ++V+  L G    L   E++E++   ++ ++
+Sbjct  144  SNGKAVVLKVLRPNVETKIQADLLLMSQTAKVIDYLLGEGNRLRPAEVIEDYRVTILGEL  203
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQAGIPVDLK  421
+            +L+ EA N    + NF +  A+  P     F    ++V      +PVS            
+Sbjct  204  NLKLEALNAIKLRNNFIDSDALYIPYVYEEFCYPRLMVMERIYGIPVSDIVALKAQGTNF  263
+
+Query  422  RKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVP  481
+            + +A  G+ +    +F DNF HAD+HPGNI +   N  +                     
+Sbjct  264  KLLAERGVELFFTQVFRDNFFHADMHPGNIFISRENPENPY-------------------  304
+
+Query  482  SSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEG  541
+                    + LD GI+  L   D R     F+A       R+A+L +     SE  D++ 
+Sbjct  305  -------YIGLDCGIMGTLSEVDKRYLAENFLAFFNRDYHRIAQLYIESGWVSEKTDLQA  357
+
+Query  542  FKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLG  601
+            F  E A+ V         L+++    +L  +F+      + ++     +   ++ +EGLG
+Sbjct  358  F--EQAIKVVCEPMFNKPLDEISFGHVLLELFRTARHFDIVVQPQLVLLEKTLLYIEGLG  415
+
+Query  602  RSLDPKLDILEAARPFL  618
+            R L P+LD+ + A+PFL
+Sbjct  416  RQLYPQLDLWQTAKPFL  432
+
+
+
+
+Range 2: 60 to 140
+
+Score:45.1 bits(105), Expect:0.002, 
+Method:Compositional matrix adjust., 
+Identities:30/88(34%), Positives:43/88(48%), Gaps:14/88(15%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWT----HTERFLR---QA  189
+            A +  GP YIKLGQ  STRRDL S+ +  + + L  +V P          E  L+   + 
+Sbjct  60   AMQELGPVYIKLGQMLSTRRDLLSDEWATELAMLQDKVPPFDGALARLAIEAELKAPIET  119
+
+Query  190  FGDDWGSILSFENREPVGSGCVAQVYKA  217
+            F DD+       N  P+ S  ++QV+ A
+Sbjct  120  FFDDF-------NETPLASASISQVHTA  140
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Shewanella sp. MR-4]
+Sequence ID: Q0HE99.1 Length: 549
+Range 1: 144 to 432
+
+Score:104 bits(260), Expect:2e-22, 
+Method:Compositional matrix adjust., 
+Identities:79/317(25%), Positives:140/317(44%), Gaps:29/317(9%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGI-KWLSLPEIVEEFEKLMVQQI  361
+            +N  +V +KVL P + A++  DLLLM   ++++  L G    L   E++E++   ++ ++
+Sbjct  144  SNGKAVVLKVLRPNVEAKIQADLLLMSQTAKIIDYLLGEGNRLRPSEVIEDYRVTILGEL  203
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQAGIPVDLK  421
+            +L+ EA N    + NF +  A+  P     F    ++V      +PVS            
+Sbjct  204  NLKLEALNAIKLRNNFLDSDALYIPYVYEEFCYPRLMVMERIYGIPVSDIAALKAQGTNF  263
+
+Query  422  RKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVP  481
+            + +A  G+ +    +F DNF HAD+HPGNI +   +  +                     
+Sbjct  264  KLLAERGVELFFTQVFRDNFFHADMHPGNIFISRDHPENPY-------------------  304
+
+Query  482  SSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEG  541
+                    + LD GI+  L   D R     F+A       R+A+L +     SE  D++ 
+Sbjct  305  -------YIGLDCGIMGTLSEVDKRYLAENFLAFFNRDYHRIAQLYIESGWVSEKTDLQA  357
+
+Query  542  FKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLG  601
+            F  E A+ V         L+++    +L  +F+      + ++     +   ++ +EGLG
+Sbjct  358  F--EQAIKVVCEPMFNKPLDEISFGHVLLELFRTARHFDIVVQPQLVLLEKTLLYIEGLG  415
+
+Query  602  RSLDPKLDILEAARPFL  618
+            R L P+LD+ + A+PFL
+Sbjct  416  RQLYPQLDLWQTAKPFL  432
+
+
+
+
+Range 2: 60 to 140
+
+Score:46.6 bits(109), Expect:6e-04, 
+Method:Compositional matrix adjust., 
+Identities:26/81(32%), Positives:38/81(46%), Gaps:0/81(0%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGS  196
+            A +  GP YIKLGQ  STRRDL S+ +  + + L  +V P       + +         S
+Sbjct  60   AMQELGPVYIKLGQMLSTRRDLLSDEWANELAMLQDKVPPFDGALARQAIETELKAPIES  119
+
+Query  197  ILSFENREPVGSGCVAQVYKA  217
+                 N  P+ S  ++QV+ A
+Sbjct  120  FFDDFNETPLASASISQVHTA  140
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Shewanella sp. ANA-3]
+Sequence ID: A0L1M6.1 Length: 549
+Range 1: 144 to 432
+
+Score:104 bits(259), Expect:3e-22, 
+Method:Compositional matrix adjust., 
+Identities:79/317(25%), Positives:139/317(43%), Gaps:29/317(9%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGI-KWLSLPEIVEEFEKLMVQQI  361
+            +N  +V +KVL P +  ++  DLLLM   ++V+  L G    L   E++E++   ++ ++
+Sbjct  144  SNGKAVVLKVLRPNVETKIQADLLLMSQTAKVIDYLLGEGNRLRPSEVIEDYRVTILGEL  203
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQAGIPVDLK  421
+            +L+ EA N    + NF +  A+  P     F    ++V      +PVS            
+Sbjct  204  NLKLEALNAIKLRNNFLDSDALYIPYVYEEFCYPRLMVMERIYGIPVSDIAALKAQGTNF  263
+
+Query  422  RKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVP  481
+            + +A  G+ +    +F DNF HAD+HPGNI +   +  +                     
+Sbjct  264  KLLAERGVELFFTQVFRDNFFHADMHPGNIFISREHPENPY-------------------  304
+
+Query  482  SSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEG  541
+                    + LD GI+  L   D R     F+A       R+A+L +     SE  D++ 
+Sbjct  305  -------YIGLDCGIMGTLSEVDKRYLAENFLAFFNRDYHRIAQLYIESGWVSEKTDLQA  357
+
+Query  542  FKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLG  601
+            F  E A+ V         L+++    +L  +F+      + ++     +   ++ +EGLG
+Sbjct  358  F--EQAIKVVCEPMFNKPLDEISFGHVLLELFRTARHFDIVVQPQLVLLEKTLLYIEGLG  415
+
+Query  602  RSLDPKLDILEAARPFL  618
+            R L P+LD+ + A+PFL
+Sbjct  416  RQLYPQLDLWQTAKPFL  432
+
+
+
+
+Range 2: 60 to 140
+
+Score:44.3 bits(103), Expect:0.003, 
+Method:Compositional matrix adjust., 
+Identities:25/81(31%), Positives:38/81(46%), Gaps:0/81(0%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGS  196
+            A +  GP YIKLGQ  STRRDL S+ +  + + L  +V P       + +         S
+Sbjct  60   AMQELGPVYIKLGQMLSTRRDLLSDEWANELAMLQDKVPPFDGALARQAIEAELKAPIES  119
+
+Query  197  ILSFENREPVGSGCVAQVYKA  217
+                 +  P+ S  ++QV+ A
+Sbjct  120  YFDDFDETPLASASISQVHTA  140
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Shewanella halifaxensis HAW-EB4]
+Sequence ID: B0TJ18.1 Length: 549
+Range 1: 144 to 432
+
+Score:103 bits(258), Expect:4e-22, 
+Method:Compositional matrix adjust., 
+Identities:87/320(27%), Positives:143/320(44%), Gaps:35/320(10%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGIKWLSLP-EIVEEFEKLMVQQI  361
+            +N  +V +K+L P +  +VH DLLLM   +  L  L G      P E+VE++   +  ++
+Sbjct  144  SNGAAVVLKILRPDVEQKVHADLLLMSQAADFLETLLGTNNRLRPAEVVEDYRTTIEGEL  203
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVS---SYQQAGIPV  418
+            +L+ EA N    + NF +  A+  P          ++V    + +PVS   + +  G  +
+Sbjct  204  NLKLEALNAIKLRNNFIDSNALYIPYMYEELCFTRLIVMERIDGIPVSDKVALEAQGTNL  263
+
+Query  419  DLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVV  478
+             L   +A  G+ +    +F DNF HAD+HPGNI V        S+E         D L +
+Sbjct  264  KL---LAERGVELFFTQVFRDNFFHADMHPGNIFV--------SREHP------NDPLYI  306
+
+Query  479  AVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRD  538
+                         LD GI+  L   D R     F+A      +R+A+L +     S   D
+Sbjct  307  G------------LDCGIMGTLTEEDKRYLAENFLAFFNRDYRRIAQLYIESGWVSPDTD  354
+
+Query  539  VEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLE  598
+            V  F  E A+ V         L+++    +L  +F+      + ++     +   ++ +E
+Sbjct  355  VAAF--EQAVKVVCEPMFNKPLDEISFGHVLLELFRTARRFDMVVQPQLVLLEKTLLYIE  412
+
+Query  599  GLGRSLDPKLDILEAARPFL  618
+            GLGR L P+LD+ + A+PFL
+Sbjct  413  GLGRQLYPQLDLWQTAKPFL  432
+
+
+
+
+Range 2: 60 to 140
+
+Score:43.1 bits(100), Expect:0.007, 
+Method:Compositional matrix adjust., 
+Identities:25/81(31%), Positives:37/81(45%), Gaps:0/81(0%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGS  196
+            A +  GP YIK GQ  STRRDL S+ +  + + L  RV P         +         S
+Sbjct  60   AMQELGPVYIKFGQMLSTRRDLLSDEWAEELAMLQDRVPPFDSAIARASIETELNAPIES  119
+
+Query  197  ILSFENREPVGSGCVAQVYKA  217
+              +  +  P+ S  ++QV+ A
+Sbjct  120  YFNDFDDIPLASASISQVHTA  140
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Paraburkholderia xenovorans LB400]
+Sequence ID: Q145N7.1 Length: 525
+Range 1: 92 to 430
+
+Score:103 bits(257), Expect:5e-22, 
+Method:Compositional matrix adjust., 
+Identities:110/388(28%), Positives:163/388(42%), Gaps:56/388(14%)
+
+Query  238  LPPFSHTGAVGGLRELFGYLGNGRKPPENLADQSFLERLLLPKADLVGSNAGVSRAQVPG  297
+            +PPF    A+G + +  G       P + L D    ER+ +  A    S A V  A V  
+Sbjct  92   VPPFDSAVAIGLVEKSLG------APVDVLFDD--FERVPVASA----SIAQVHFATVKA  139
+
+Query  298  HQPEATNLISVAVKVLHPGLLAQVHMDLLLMK-IGSRVLGVLPGIKWLSLPEIVEEFEKL  356
+             Q       +VAVKVL P +L  +  DL L++ I      +    K L   E+V EF+K 
+Sbjct  140  GQHAGK---AVAVKVLRPNMLPVIDSDLALLRDIAVWAERLWADGKRLKPREVVAEFDKY  196
+
+Query  357  MVQQIDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVS---SYQQ  413
+            +  ++DL  EA N    + NF  +  +  P     F T  VLV      VP+S   + + 
+Sbjct  197  LHDELDLMREAANGSQLRRNFAGLDLLLVPEMYWEFCTPTVLVMERMVGVPISQVETLRA  256
+
+Query  414  AGIPVDLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADIC  473
+            AG+ +    K+AR G+ +    +F D F HAD+HPGNI V                    
+Sbjct  257  AGVDIP---KLAREGVEIFFTQVFRDGFFHADMHPGNIQV--------------------  293
+
+Query  474  DTLVVAVPSSLCPL---RLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHH  530
+                     SL P    R + LD GI+  L   D       F+A       RVA L L  
+Sbjct  294  ---------SLDPAHFGRYIALDFGIIGALSDFDKNYLAQNFLAFFKRDYHRVATLHLES  344
+
+Query  531  ARASECRDVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASI  590
+                    VE  + E A+           L+ + +  +L  +F       V+++     +
+Sbjct  345  GWVPPTTRVE--ELESAIRAVCEPYFDRALKDISLGQVLMRLFSTSRRFNVEIQPQLVLL  402
+
+Query  591  VFAIMVLEGLGRSLDPKLDILEAARPFL  618
+               ++ +EGLGRSLDP+LD+ + A+P+L
+Sbjct  403  QKTMLNVEGLGRSLDPELDLWKTAKPYL  430
+
+
+
+
+Range 2: 55 to 135
+
+Score:43.5 bits(101), Expect:0.004, 
+Method:Compositional matrix adjust., 
+Identities:26/81(32%), Positives:38/81(46%), Gaps:0/81(0%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGS  196
+            A E+ GP ++K GQ  STRRDL       + +KL  +V P         + ++ G     
+Sbjct  55   ALESLGPIFVKFGQVLSTRRDLLPVDIANELAKLQDQVPPFDSAVAIGLVEKSLGAPVDV  114
+
+Query  197  ILSFENREPVGSGCVAQVYKA  217
+            +     R PV S  +AQV+ A
+Sbjct  115  LFDDFERVPVASASIAQVHFA  135
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Photorhabdus laumondii subsp. laumondii TTO1]
+Sequence ID: Q7MZ83.1 Length: 545
+Range 1: 148 to 432
+
+Score:103 bits(257), Expect:5e-22, 
+Method:Compositional matrix adjust., 
+Identities:81/313(26%), Positives:136/313(43%), Gaps:29/313(9%)
+
+Query  307  SVAVKVLHPGLLAQVHMDLLLM-KIGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQIDLRY  365
+             + +KV+ P +L  +  D+ LM ++ + V  +LP  + L   E+V E+EK ++ +++L  
+Sbjct  148  EIVIKVIRPDILPIIKADIRLMYRLANWVPMLLPDGRRLRPREVVREYEKTLIDELNLLR  207
+
+Query  366  EAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQAGIPVDLKRKIA  425
+            EA N    + NF N   +  P     +    VLV      +PVS  +         R +A
+Sbjct  208  EAANAIQLRRNFENSSTLYVPEIYSDYCRENVLVMERVYGIPVSDIEALEAQNTNMRLLA  267
+
+Query  426  RLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVPSSLC  485
+              G+ +    +F D+F HAD+HPGNI V       S +  +       D   + +     
+Sbjct  268  ERGVQVFFTQVFRDSFFHADMHPGNIFV-------SYEHPE-------DPFYIGI-----  308
+
+Query  486  PLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEGFKTE  545
+                   D GIV  L   D R     F+A      ++VAEL +         +VE F  E
+Sbjct  309  -------DYGIVGSLNKDDKRYLAENFIAFFNRDYRKVAELHVDSGWVPSDTNVEDF--E  359
+
+Query  546  MAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLGRSLD  605
+             A+           L ++    +L ++F       + ++     +   ++ +EGLGR L 
+Sbjct  360  FAIRTVCEPIFEKPLAEISFGHVLLNLFNTARRFNMAVQPQLVLLQKTLLYVEGLGRQLY  419
+
+Query  606  PKLDILEAARPFL  618
+            P+LD+ + A+PFL
+Sbjct  420  PQLDLWKTAKPFL  432
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Delftia acidovorans SPH-1]
+Sequence ID: A9BP42.1 Length: 521
+Range 1: 147 to 431
+
+Score:103 bits(256), Expect:7e-22, 
+Method:Compositional matrix adjust., 
+Identities:90/319(28%), Positives:138/319(43%), Gaps:41/319(12%)
+
+Query  307  SVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGI-KWLSLPEIVEEFEKLMVQQIDLRY  365
+             VAVKVL PG+   +  DL LM + +R +  L    K L   ++V EF+  +  ++DL  
+Sbjct  147  DVAVKVLRPGMKTVIDKDLALMHMMARWVERLSADGKRLKPRQVVAEFDNYLHDELDLIR  206
+
+Query  366  EAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQ---QAGIPVDLKR  422
+            EA N    + N   +  V  P     F   +V+V      VP+S  +   +AG+ +    
+Sbjct  207  EASNAAQLRRNMEGLDLVLIPEVYWDFCRSDVMVMQRMTGVPISQVERLREAGVDIP---  263
+
+Query  423  KIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVPS  482
+            K+AR G+ +    +F D F HAD+HPGNI+V                             
+Sbjct  264  KLARDGVTIFFTQVFRDGFFHADMHPGNIMV-----------------------------  294
+
+Query  483  SLCPL---RLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDV  539
+            SL P    R + LD GIV  L   D       F A      +RVAEL +          V
+Sbjct  295  SLEPETFGRYISLDFGIVGTLTEYDKEYLAQNFTAFFRRDYKRVAELHIESGWVPPSTRV  354
+
+Query  540  EGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEG  599
+            +  + E A+           L ++ +  +L  +F+     +V+++     +   ++ +EG
+Sbjct  355  D--ELEAAIRAVCEPYFDRPLAEISLGMVLMRLFQTSRRFQVEIQPQLVLLQKTLLNIEG  412
+
+Query  600  LGRSLDPKLDILEAARPFL  618
+            LGR LDP LD+   A+PFL
+Sbjct  413  LGRQLDPNLDLWSTAKPFL  431
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Shewanella loihica PV-4]
+Sequence ID: A3QIE3.1 Length: 549
+Range 1: 144 to 432
+
+Score:102 bits(254), Expect:1e-21, 
+Method:Compositional matrix adjust., 
+Identities:87/320(27%), Positives:143/320(44%), Gaps:35/320(10%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGI-KWLSLPEIVEEFEKLMVQQI  361
+            +N   V +KVL P +  +VH DLLLM   ++VL  L G    L   E+VE++   +  ++
+Sbjct  144  SNGEEVVLKVLRPNVEEKVHADLLLMTQSAQVLETLLGHGNRLRPAEVVEDYRTTIEGEL  203
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVS---SYQQAGIPV  418
+            +L+ EA N    + NF +  A+  P     F    ++V      VPVS   + +  G  +
+Sbjct  204  NLKLEALNAIKLRNNFIDSGALYIPKMYEEFCFTRLIVMERIYGVPVSDRAALEAQGTNL  263
+
+Query  419  DLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVV  478
+             L   +A  G+ +    +F DNF HAD+HPGNI V       S++  +       D   +
+Sbjct  264  KL---LAERGVELFFTQVFRDNFFHADMHPGNIFV-------STEHPE-------DPFYI  306
+
+Query  479  AVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRD  538
+                         LD GI+  L   D R     F+A       R+A+L +     +   D
+Sbjct  307  G------------LDCGIMGTLTEQDKRYLAENFLAFFNRDYTRIAQLYIESGWVAADTD  354
+
+Query  539  VEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLE  598
+            +  F  E A+ V         L+++    +L  +F+      + ++     +   ++ +E
+Sbjct  355  LVAF--EQAIKVVCEPMFNKPLDEISFGHVLLELFRTARRFDMVVQPQLVLLEKTLLYIE  412
+
+Query  599  GLGRSLDPKLDILEAARPFL  618
+            GLGR L P+LD+ + A+PFL
+Sbjct  413  GLGRQLYPQLDLWQTAKPFL  432
+
+
+
+
+Range 2: 60 to 140
+
+Score:43.9 bits(102), Expect:0.004, 
+Method:Compositional matrix adjust., 
+Identities:25/81(31%), Positives:37/81(45%), Gaps:0/81(0%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGS  196
+            A +  GP YIK GQ  STRRDL S+ +  + + L  RV P         +    G    +
+Sbjct  60   AMQELGPVYIKFGQMLSTRRDLLSDEWAEELAMLQDRVPPFDSAIARAQIEAELGAPIET  119
+
+Query  197  ILSFENREPVGSGCVAQVYKA  217
+                 +  P+ S  ++QV+ A
+Sbjct  120  YFDNFDDTPLASASISQVHTA  140
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Burkholderia mallei SAVP1]
+Sequence ID: A1V750.1 Length: 525
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Burkholderia mallei NCTC 10229]
+Sequence ID: A2S8L4.1 Length: 525
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Burkholderia mallei NCTC 10247]
+Sequence ID: A3MNU1.1 Length: 525
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Burkholderia pseudomallei 668]
+Sequence ID: A3N5V1.1 Length: 525
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Burkholderia pseudomallei 1106a]
+Sequence ID: A3NRJ7.1 Length: 525
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Burkholderia pseudomallei 1710b]
+Sequence ID: Q3JVZ2.1 Length: 525
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Burkholderia mallei ATCC 23344]
+Sequence ID: Q62MP2.1 Length: 525
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Burkholderia pseudomallei K96243]
+Sequence ID: Q63X97.1 Length: 525 
+Range 1: 146 to 430
+
+Score:101 bits(251), Expect:2e-21, 
+Method:Compositional matrix adjust., 
+Identities:92/319(29%), Positives:139/319(43%), Gaps:41/319(12%)
+
+Query  307  SVAVKVLHPGLLAQVHMDLLLMK-IGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQIDLRY  365
+            +VAVKVL P +L  +  DL LM+ I +    +    + L   E+V EF+K +  ++DL  
+Sbjct  146  AVAVKVLRPNMLPVIDSDLALMRDIATWAERLWADGRRLKPREVVAEFDKYLHDELDLMR  205
+
+Query  366  EAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVS---SYQQAGIPVDLKR  422
+            EA N    + NF  +  +  P     + T  VLV      VP+S   + + AG+ +    
+Sbjct  206  EAANGSQLRRNFAGLDLLLVPEMFWDYSTPAVLVMERMTGVPISQVDTLRAAGVDIP---  262
+
+Query  423  KIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVPS  482
+            K+AR G+ +    +F D F HAD+HPGNI V                             
+Sbjct  263  KLAREGVEIFFTQVFRDGFFHADMHPGNIQV-----------------------------  293
+
+Query  483  SLCPL---RLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDV  539
+            SL P    R + LD GIV  L   D       F+A       RVA L L          V
+Sbjct  294  SLDPKHFGRYIALDFGIVGALSDFDKNYLAQNFLAFFKRDYHRVATLHLESGWVPPDTRV  353
+
+Query  540  EGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEG  599
+            E  + E A+           L+ + +  +L  +F       V+++     +   ++ +EG
+Sbjct  354  E--ELESAIRAVCEPYFDRALKDISLGQVLMRLFSTSRRFNVEIQPQLVLLQKTMLNVEG  411
+
+Query  600  LGRSLDPKLDILEAARPFL  618
+            LGRSLDP+LD+ + A+P+L
+Sbjct  412  LGRSLDPELDLWKTAKPYL  430
+
+
+
+
+Range 2: 52 to 135
+
+Score:48.1 bits(113), Expect:2e-04, 
+Method:Compositional matrix adjust., 
+Identities:28/84(33%), Positives:41/84(48%), Gaps:0/84(0%)
+
+Query  134  LLKATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDD  193
+            L +A E+ GP ++K GQ  STRRDL    F  + +KL  +V P         + ++ G  
+Sbjct  52   LRRALESLGPIFVKFGQVLSTRRDLLPVDFANELAKLQDQVPPFDSAVAIAIVEKSLGAR  111
+
+Query  194  WGSILSFENREPVGSGCVAQVYKA  217
+               +     R PV S  +AQV+ A
+Sbjct  112  IDVLFDEFERVPVASASIAQVHFA  135
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Paraburkholderia phytofirmans PsJN]
+Sequence ID: B2SX38.1 Length: 525
+Range 1: 146 to 430
+
+Score:101 bits(251), Expect:3e-21, 
+Method:Compositional matrix adjust., 
+Identities:92/319(29%), Positives:138/319(43%), Gaps:41/319(12%)
+
+Query  307  SVAVKVLHPGLLAQVHMDLLLMK-IGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQIDLRY  365
+            +VAVKVL P +L  +  DL L++ I      +    K L   E+V EF+K +  ++DL  
+Sbjct  146  AVAVKVLRPNMLPVIDSDLALLRDIAVWAERLWADGKRLKPREVVAEFDKYLHDELDLMR  205
+
+Query  366  EAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVS---SYQQAGIPVDLKR  422
+            EA N    + NF  +  +  P     F T  VLV      VP+S   + + AG+ +    
+Sbjct  206  EAANGSQLRRNFAGLDLLLVPEMYWEFCTPTVLVMERMVGVPISQVETLRAAGVDIP---  262
+
+Query  423  KIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVPS  482
+            K+AR G+ +    +F D F HAD+HPGNI V                             
+Sbjct  263  KLAREGVEIFFTQVFRDGFFHADMHPGNIQV-----------------------------  293
+
+Query  483  SLCPL---RLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDV  539
+            SL P    R + LD GI+  L   D       F+A       RVA L L          V
+Sbjct  294  SLDPAHFGRYIALDFGIIGALSDFDKNYLAQNFLAFFKRDYHRVATLHLESGWVPPTTRV  353
+
+Query  540  EGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEG  599
+            E  + E A+           L+ + +  +L  +F       V+++     +   ++ +EG
+Sbjct  354  E--ELESAIRAVCEPYFDRALKDISLGQVLMRLFSTSRRFNVEIQPQLVLLQKTMLNVEG  411
+
+Query  600  LGRSLDPKLDILEAARPFL  618
+            LGRSLDP+LD+ + A+P+L
+Sbjct  412  LGRSLDPELDLWKTAKPYL  430
+
+
+
+
+Range 2: 55 to 135
+
+Score:47.4 bits(111), Expect:3e-04, 
+Method:Compositional matrix adjust., 
+Identities:28/81(35%), Positives:38/81(46%), Gaps:0/81(0%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGS  196
+            A E+ GP ++K GQ  STRRDL       + +KL  +V P       R +  A G     
+Sbjct  55   ALESLGPIFVKFGQVLSTRRDLLPVDIADELAKLQDQVPPFESAVAIRLVENALGAPVDV  114
+
+Query  197  ILSFENREPVGSGCVAQVYKA  217
+            +     R PV S  +AQV+ A
+Sbjct  115  LFDDFERVPVASASIAQVHFA  135
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Shewanella pealeana ATCC 700345]
+Sequence ID: A8H968.1 Length: 549
+Range 1: 144 to 432
+
+Score:101 bits(251), Expect:3e-21, 
+Method:Compositional matrix adjust., 
+Identities:84/320(26%), Positives:140/320(43%), Gaps:35/320(10%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGIKWLSLP-EIVEEFEKLMVQQI  361
+            +N  +V +KVL P +  +VH DLLLM   +  L  L G      P E+VE++   +  ++
+Sbjct  144  SNGAAVVLKVLRPDVEKKVHADLLLMSQAADFLERLLGANNRLRPAEVVEDYRTTIEGEL  203
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVS---SYQQAGIPV  418
+            +L+ EA N    + NF +  A+  P          ++V    + +PVS   + +  G  +
+Sbjct  204  NLKLEALNAIKLRNNFIDSNALYIPYMYEELCFTRLIVMERIDGIPVSDKVALEAQGTNL  263
+
+Query  419  DLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVV  478
+             L   +A  G+ +    +F DNF HAD+HPGN+ V   +                D   +
+Sbjct  264  KL---LAERGVELFFTQVFRDNFFHADMHPGNVFVSREHP--------------NDPFYI  306
+
+Query  479  AVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRD  538
+                         LD GI+  L   D R     F+A      +R+A+L +     S   D
+Sbjct  307  G------------LDCGIMGTLTDEDKRYLAENFLAFFNRDYRRIAQLYIESGWVSADTD  354
+
+Query  539  VEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLE  598
+            V  F  E A+ V         L+++    +L  +F+      + ++     +   ++ +E
+Sbjct  355  VGAF--EQAVKVVCEPMFNKPLDEISFGHVLLELFRTARRFDMVVQPQLVLLEKTLLYIE  412
+
+Query  599  GLGRSLDPKLDILEAARPFL  618
+            GLGR L P+LD+ + A+PFL
+Sbjct  413  GLGRQLYPQLDLWQTAKPFL  432
+
+
+
+
+Range 2: 60 to 140
+
+Score:43.5 bits(101), Expect:0.005, 
+Method:Compositional matrix adjust., 
+Identities:24/81(30%), Positives:37/81(45%), Gaps:0/81(0%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGS  196
+            A +  GP YIK GQ  STRRDL S+ +  + + L  RV P         + +        
+Sbjct  60   AMQELGPVYIKFGQMLSTRRDLLSDEWAEELAMLQDRVPPFDSAIARESIEKELNAPIER  119
+
+Query  197  ILSFENREPVGSGCVAQVYKA  217
+              +  +  P+ S  ++QV+ A
+Sbjct  120  YFNDFDDTPLASASISQVHTA  140
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Shewanella sp. W3-18-1]
+Sequence ID: A1RP80.1 Length: 549
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Shewanella putrefaciens CN-32]
+Sequence ID: A4Y2Q3.1 Length: 549 
+Range 1: 144 to 432
+
+Score:100 bits(250), Expect:4e-21, 
+Method:Compositional matrix adjust., 
+Identities:79/317(25%), Positives:138/317(43%), Gaps:29/317(9%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGI-KWLSLPEIVEEFEKLMVQQI  361
+            +N  +V +KVL P + A++  DL LM   + +L    G    L   E++E++   ++ ++
+Sbjct  144  SNGKAVVLKVLRPNVEAKILADLQLMSQTANLLEYFLGEGNRLRPAEVIEDYRVTILGEL  203
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQAGIPVDLK  421
+            +L+ EA N    + NF N  A+  P     F    ++V      +PVS            
+Sbjct  204  NLKLEALNAIKLRNNFLNSDALYVPYVYEEFCYPRLMVMERIYGIPVSDIAALKAQGTNF  263
+
+Query  422  RKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVP  481
+            + +A  G+ +    +F DNF HAD+HPGNI +   +  +                     
+Sbjct  264  KLLAERGVELFFTQVFRDNFFHADMHPGNIFISRDHPENPY-------------------  304
+
+Query  482  SSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEG  541
+                    + LD GI+  L   D R     F+A       R+A+L +     SE  D++ 
+Sbjct  305  -------YIGLDCGIMGTLSEVDKRYLAENFLAFFNRDYHRIAQLYIESGWVSEKTDLQA  357
+
+Query  542  FKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLG  601
+            F  E A+ V         L+++    +L  +F+   +  + ++     +   ++ +EGLG
+Sbjct  358  F--EQAIKVVCEPMFNKPLDEISFGHVLLELFRTARSFDIVVQPQLVLLEKTLLYIEGLG  415
+
+Query  602  RSLDPKLDILEAARPFL  618
+            R L P+LD+ + A+PFL
+Sbjct  416  RQLYPQLDLWQTAKPFL  432
+
+
+
+
+Range 2: 60 to 194
+
+Score:47.8 bits(112), Expect:3e-04, 
+Method:Compositional matrix adjust., 
+Identities:36/135(27%), Positives:56/135(41%), Gaps:2/135(1%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGS  196
+            A +  GP YIKLGQ  STRRDL S+ +  + + L  +V P       + +         S
+Sbjct  60   AMQELGPVYIKLGQMLSTRRDLLSDEWAIELAMLQDKVPPFDGVLARKAIEAELKASIES  119
+
+Query  197  ILSFENREPVGSGCVAQVYKAY--ANTAFLETDSVQRLGRASCLPPFSHTGAVGGLRELF  254
+            +    +  P+ S  ++QV+ A   +N   +    ++    A  L           L E F
+Sbjct  120  LFDDFDETPLASASISQVHTATLKSNGKAVVLKVLRPNVEAKILADLQLMSQTANLLEYF  179
+
+Query  255  GYLGNGRKPPENLAD  269
+               GN  +P E + D
+Sbjct  180  LGEGNRLRPAEVIED  194
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Paraburkholderia phymatum STM815]
+Sequence ID: B2JCV1.1 Length: 527
+Range 1: 92 to 430
+
+Score:100 bits(249), Expect:4e-21, 
+Method:Compositional matrix adjust., 
+Identities:105/389(27%), Positives:162/389(41%), Gaps:58/389(14%)
+
+Query  238  LPPFSHTGAVGGLRELFGYLGNGRKPPENLADQSFLERLLLPKADLVGSN-AGVSRAQVP  296
+            +PPF    A+  + +  G       P + + D    ER+ +  A +   + A +   Q  
+Sbjct  92   VPPFDSAVAIAIIEKSLG------APVDTIFDD--FERVPVASASIAQVHFATLKIGQHA  143
+
+Query  297  GHQPEATNLISVAVKVLHPGLLAQVHMDLLLMK-IGSRVLGVLPGIKWLSLPEIVEEFEK  355
+            G Q        VAVKVL P +L  +  DL L++ I      +    K L   E+V EF+K
+Sbjct  144  GKQ--------VAVKVLRPNMLPVIDSDLALLRDIAVWAERLWADGKRLKPREVVAEFDK  195
+
+Query  356  LMVQQIDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVS---SYQ  412
+             +  ++DL  EA N    + NF  +  +  P     + T  VLV      VP+S   + +
+Sbjct  196  YLHDELDLMREAANGSQLRRNFAGLDLLLVPEMYWEYCTANVLVMERMVGVPISQVDTLR  255
+
+Query  413  QAGIPVDLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADI  472
+             AG+ +    K+AR G+ +    +F D F HAD+HPGNI V                   
+Sbjct  256  VAGVDIP---KLAREGVEIFFTQVFRDGFFHADMHPGNIQV-------------------  293
+
+Query  473  CDTLVVAVPSSLCPL---RLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILH  529
+                      SL P    R + LD GI+  L   D       F+A       RVA L L 
+Sbjct  294  ----------SLDPAHFGRYIALDFGIIGALSDFDKNYLAQNFLAFFKRDYHRVATLHLE  343
+
+Query  530  HARASECRDVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFAS  589
+                     VE  + E A+           L+ + +  +L  +F       V+++     
+Sbjct  344  SGWVPATTRVE--ELESAIRAVCEPYFDRALKDISLGQVLMRLFSTSRRFNVEIQPQLVL  401
+
+Query  590  IVFAIMVLEGLGRSLDPKLDILEAARPFL  618
+            +   ++ +EGLGRSLDP+LD+ + A+P+L
+Sbjct  402  LQKTMLNVEGLGRSLDPELDLWKTAKPYL  430
+
+
+
+
+Range 2: 55 to 135
+
+Score:47.4 bits(111), Expect:3e-04, 
+Method:Compositional matrix adjust., 
+Identities:27/81(33%), Positives:39/81(48%), Gaps:0/81(0%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGS  196
+            A E+ GP ++K GQ  STRRDL       + +KL  +V P         + ++ G    +
+Sbjct  55   ALESLGPIFVKFGQVLSTRRDLLRPDIATELAKLQDQVPPFDSAVAIAIIEKSLGAPVDT  114
+
+Query  197  ILSFENREPVGSGCVAQVYKA  217
+            I     R PV S  +AQV+ A
+Sbjct  115  IFDDFERVPVASASIAQVHFA  135
+
+
+
+
+>RecName: Full=Uncharacterized protein sll0095 [Synechocystis sp. PCC 6803 substr. Kazusa]
+Sequence ID: Q55884.1 Length: 567
+Range 1: 101 to 443
+
+Score:100 bits(248), Expect:8e-21, 
+Method:Compositional matrix adjust., 
+Identities:101/398(25%), Positives:168/398(42%), Gaps:64/398(16%)
+
+Query  238  LPPFSHTGAVGGL-RELFGYLGNGRKPPENLADQSFLERLLLPKADLVGSNAGVSRAQVP  296
+            +PPF    A+  + +EL G +           D+ F +  + P A    S   V RA +P
+Sbjct  101  VPPFDSRQAIAVIEQELHGAI-----------DEIFQQFEVTPLAS--ASLGQVHRAVLP  147
+
+Query  297  GHQPEATNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLGV-LPGIKWLS----LPEIVE  351
+              +       +V VKV  PGL + +++D  L+    R+    LPG + L+    +  I +
+Sbjct  148  TGE-------AVVVKVQRPGLDSLLNLDFELLHQTLRLAKRWLPGFRRLAQKYEIEAIYQ  200
+
+Query  352  EFEKLMVQQIDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSY  411
+            EF  L+  +ID  +E +N E F+ NF +   V+ P     + TR VL   Y   + V   
+Sbjct  201  EFFSLLFLEIDYIHEGKNAERFRQNFADYPRVRVPEIYWQYTTRMVLTLEYLPGIKVDDR  260
+
+Query  412  Q---QAGIPVDLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQ  468
+            Q    AGI +DL   + + GI   LK + VD F  +D HPGN+ V               
+Sbjct  261  QALETAGINLDL---VIQTGICAYLKQLLVDGFFQSDPHPGNMAVDS-------------  304
+
+Query  469  QADICDTLVVAVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELIL  528
+            Q D                 L+  D G +AE++          F AV+     +V E ++
+Sbjct  305  QGD-----------------LIFYDFGTMAEVKIIAKDQMVQTFFAVLRKDTNQVLEALI  347
+
+Query  529  HHARASECRDVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFA  588
+            +        D+   K  +  L+   R   I ++      +   V+ +      +L     
+Sbjct  348  YMGLVEPKGDLSPIKRIINFLLDNFRDKPIDIKAF--DQVGEEVYAMFQQQPFRLPPQMT  405
+
+Query  589  SIVFAIMVLEGLGRSLDPKLDILEAARPFLLTGPVCPP  626
+             I+ +I  L+G+ R+LDP+ +++ A++PF+ +  V  P
+Sbjct  406  FILKSISTLDGIARALDPRYNLIAASQPFIQSITVAQP  443
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Shewanella piezotolerans WP3]
+Sequence ID: B8CI04.1 Length: 549
+Range 1: 144 to 432
+
+Score:99.8 bits(247), Expect:9e-21, 
+Method:Compositional matrix adjust., 
+Identities:85/320(27%), Positives:140/320(43%), Gaps:35/320(10%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGIKWLSLP-EIVEEFEKLMVQQI  361
+            +N   V +KVL P +  +VH D+ LM   +  L  L G      P E+VE++   +  ++
+Sbjct  144  SNGAKVVLKVLRPDVEQKVHADIQLMSQAANFLESLLGANNRLRPAEVVEDYRTTIEGEL  203
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVS---SYQQAGIPV  418
+            +L+ EA N    + NF +  A+  P          ++V    + VPVS   + +  G  +
+Sbjct  204  NLKLEALNAIKLRNNFLDSNALYIPYMYEELCFTRLIVMERIDGVPVSDKAALEAQGTNL  263
+
+Query  419  DLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVV  478
+             L   +A  G+ +    +F DNF HAD+HPGNI V        S+E         D   +
+Sbjct  264  KL---LAERGVELFFTQVFRDNFFHADMHPGNIFV--------SREHP------NDPFYI  306
+
+Query  479  AVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRD  538
+                         LD GI+  L   D R     F+A      +R+A+L +     S   D
+Sbjct  307  G------------LDCGIMGTLTDEDKRYLAENFLAFFNRDYRRIAQLYIESGWVSADTD  354
+
+Query  539  VEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLE  598
+            +  F  E A+ V         L+++    +L  +F+      + ++     +   ++ +E
+Sbjct  355  ISAF--EQAVKVVCEPMFNKPLDEISFGHVLLELFRTARRFDMVVQPQLVLLEKTLLYIE  412
+
+Query  599  GLGRSLDPKLDILEAARPFL  618
+            GLGR L P+LD+ + A+PFL
+Sbjct  413  GLGRQLYPQLDLWQTAKPFL  432
+
+
+
+
+Range 2: 17 to 140
+
+Score:45.4 bits(106), Expect:0.001, 
+Method:Compositional matrix adjust., 
+Identities:35/124(28%), Positives:47/124(37%), Gaps:21/124(16%)
+
+Query  115  LLYPLTYLAPSVSTLWLHLLLK---------------------ATETSGPTYIKLGQWAS  153
+            L Y L  L PS  T W   LL+                     A +  GP YIK GQ  S
+Sbjct  17   LHYGLDDLIPSKVTPWYFKLLRGSLFWLRNKHKDKVGGERLKLAMQELGPVYIKFGQMLS  76
+
+Query  154  TRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGSILSFENREPVGSGCVAQ  213
+            TRRDL S+ +  + + L  RV P         + Q       +        P+ S  ++Q
+Sbjct  77   TRRDLLSDEWAEELAMLQDRVPPFDSAIARESIEQELNAPIETYFDDFEDTPLASASISQ  136
+
+Query  214  VYKA  217
+            V+ A
+Sbjct  137  VHTA  140
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Citrobacter koseri ATCC BAA-895]
+Sequence ID: A8ACY4.1 Length: 546
+Range 1: 145 to 433
+
+Score:99.8 bits(247), Expect:9e-21, 
+Method:Compositional matrix adjust., 
+Identities:78/320(24%), Positives:144/320(45%), Gaps:35/320(10%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDL-LLMKIGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQI  361
+            +N   V +KV+ P +L  +  DL L+ ++   V  +LP  + L   E+V E+EK ++ ++
+Sbjct  145  SNGKEVVIKVIRPDILPVIKADLKLIYRLARWVPRLLPDGRRLRPTEVVREYEKTLIDEL  204
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVS---SYQQAGIPV  418
+            +L  E+ N    + NF N   +  P     + +++++V      +PVS   + ++ G  +
+Sbjct  205  NLLRESANAIQLRRNFENSPMLYVPEVYSDYCSQDMMVMERIYGIPVSDVATLEKNGTNM  264
+
+Query  419  DLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVV  478
+             L   +A  G+ +    +F D+F HAD+HPGNI V   +  +                  
+Sbjct  265  KL---LAERGVQVFFTQVFRDSFFHADMHPGNIFVSYEHPENP-----------------  304
+
+Query  479  AVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRD  538
+                     + + +D GIV  L   D R     F+A      ++VAEL +         +
+Sbjct  305  ---------KYIGIDCGIVGSLNKEDKRYLAENFIAFFNRDYRKVAELHVDSGWVPPDTN  355
+
+Query  539  VEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLE  598
+            VE F  E A+           L ++    +L ++F       ++++     +   ++ +E
+Sbjct  356  VEEF--EFAIRTVCEPIFEKPLAEISFGHVLLNLFNTARRFNMEVQPQLVLLQKTLLYVE  413
+
+Query  599  GLGRSLDPKLDILEAARPFL  618
+            G+GR L P+LD+ + A+PFL
+Sbjct  414  GVGRQLYPQLDLWKTAKPFL  433
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Shewanella amazonensis SB2B]
+Sequence ID: A1SAK0.1 Length: 549
+Range 1: 144 to 432
+
+Score:99.4 bits(246), Expect:1e-20, 
+Method:Compositional matrix adjust., 
+Identities:78/317(25%), Positives:141/317(44%), Gaps:29/317(9%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDL-LLMKIGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQI  361
+            +N   V +KVL P + A +  DL L++++ + V  +L     L   E+VE+++  ++ ++
+Sbjct  144  SNGQQVVLKVLRPNVEANIKADLELMLQVATWVNRLLGEGNRLRPVEVVEDYQNTILGEL  203
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQAGIPVDLK  421
+            +L+ EA N    + NF +  A+  P          ++V    + +PVS  +         
+Sbjct  204  NLKLEALNATKLRNNFLDSDALYIPYVYEELCHPRLMVMERIDGIPVSDIEALNAQGTNL  263
+
+Query  422  RKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVP  481
+            + +A  G+ +    +F DNF HAD+HPGNI +   +                       P
+Sbjct  264  KLLAERGVELFFTQVFRDNFFHADMHPGNIFISREH-----------------------P  300
+
+Query  482  SSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEG  541
+             +  P   + LD GI+  L   D R     F+A       R+A+L +     S   D+  
+Sbjct  301  EN--PF-YIGLDCGIMGSLNEEDKRYLAENFLAFFNRDYHRIAQLYVESGWVSADTDILA  357
+
+Query  542  FKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLG  601
+            F+ +   LV +   N   L ++    +L  +F+      + ++     +   ++ +EGLG
+Sbjct  358  FE-QAVKLVCEPMFNK-PLNEISFGHVLLELFRTARRFDIVVQPQLVLLEKTLLYIEGLG  415
+
+Query  602  RSLDPKLDILEAARPFL  618
+            R L P+LD+ + A+PFL
+Sbjct  416  RQLYPQLDLWQTAKPFL  432
+
+
+
+
+Range 2: 60 to 140
+
+Score:43.1 bits(100), Expect:0.006, 
+Method:Compositional matrix adjust., 
+Identities:25/81(31%), Positives:36/81(44%), Gaps:0/81(0%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGS  196
+            A +  GP YIK GQ  STRRDL S+ +  + S L  RV           +         S
+Sbjct  60   AMQELGPVYIKFGQMLSTRRDLLSDEWAQELSMLQDRVPAFDSALAREAIEAELKAPIDS  119
+
+Query  197  ILSFENREPVGSGCVAQVYKA  217
+            +    +  P+ S  ++QV+ A
+Sbjct  120  LFDDFDDTPLASASISQVHTA  140
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Salmonella enterica subsp. enterica serovar Enteritidis str. P125109]
+Sequence ID: B5QW75.1 Length: 546
+Range 1: 145 to 433
+
+Score:99.0 bits(245), Expect:1e-20, 
+Method:Compositional matrix adjust., 
+Identities:80/320(25%), Positives:144/320(45%), Gaps:35/320(10%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDL-LLMKIGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQI  361
+            +N   V +KV+ P +L  +  DL L+ ++   V  +LP  + L   E+V E+EK ++ ++
+Sbjct  145  SNGKEVVIKVIRPDILPVIQADLKLIYRLARWVPRLLPDGRRLRPTEVVREYEKTLIDEL  204
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVS---SYQQAGIPV  418
+            +L  E+ N    + NF N   +  P     + ++ ++V      +PVS   + ++ G  +
+Sbjct  205  NLLRESANAIQLRRNFENSPMLYIPEVYSDYCSQNMMVMERIYGIPVSDVAALEKNGTNM  264
+
+Query  419  DLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVV  478
+             L   +A  G+ +    +F D+F HAD+HPGNI V       S +  +  Q         
+Sbjct  265  KL---LAERGVKVFFTQVFRDSFFHADMHPGNIFV-------SHEHPENPQ---------  305
+
+Query  479  AVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRD  538
+                       + +D GIV  L   D R     F+A      ++VAEL +         +
+Sbjct  306  ----------YIGIDCGIVGSLNKEDKRYLAENFIAFFNRDYRKVAELHVDSGWVPPDTN  355
+
+Query  539  VEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLE  598
+            VE F  E A+           L ++    +L ++F       ++++     +   ++ +E
+Sbjct  356  VEDF--EFAIRTVCEPIFEKPLAEISFGHVLLNLFNTARRFNMEVQPQLVLLQKTLLYVE  413
+
+Query  599  GLGRSLDPKLDILEAARPFL  618
+            G+GR L P+LD+ + A+PFL
+Sbjct  414  GVGRQLYPQLDLWKTAKPFL  433
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Salmonella enterica subsp. enterica serovar Paratyphi B str. SPB7]
+Sequence ID: A9MY99.1 Length: 546
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Salmonella enterica subsp. enterica serovar Newport str. SL254]
+Sequence ID: B4SZ75.1 Length: 546
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Salmonella enterica subsp. enterica serovar Heidelberg str. SL476]
+Sequence ID: B4TBR5.1 Length: 546
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Salmonella enterica subsp. enterica serovar Schwarzengrund str. CVM19633]
+Sequence ID: B4TNY1.1 Length: 546
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Salmonella enterica subsp. enterica serovar Paratyphi A str. AKU_12601]
+Sequence ID: B5BIY1.1 Length: 546
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Salmonella enterica subsp. enterica serovar Agona str. SL483]
+Sequence ID: B5EZV0.1 Length: 546
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Salmonella enterica subsp. enterica serovar Dublin str. CT_02021853]
+Sequence ID: B5FNW8.1 Length: 546
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Salmonella enterica subsp. enterica serovar Paratyphi C str. RKS4594]
+Sequence ID: C0Q3E3.1 Length: 546
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Salmonella enterica subsp. enterica serovar Typhimurium str. LT2]
+Sequence ID: P0A197.1 Length: 546
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Salmonella enterica subsp. enterica serovar Typhi]
+Sequence ID: P0A198.1 Length: 546
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Salmonella enterica subsp. enterica serovar Choleraesuis str. SC-B67]
+Sequence ID: Q57HN6.1 Length: 546
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Salmonella enterica subsp. enterica serovar Paratyphi A str. ATCC 9150]
+Sequence ID: Q5PKP2.1 Length: 546 
+Range 1: 145 to 433
+
+Score:99.0 bits(245), Expect:1e-20, 
+Method:Compositional matrix adjust., 
+Identities:80/320(25%), Positives:144/320(45%), Gaps:35/320(10%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDL-LLMKIGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQI  361
+            +N   V +KV+ P +L  +  DL L+ ++   V  +LP  + L   E+V E+EK ++ ++
+Sbjct  145  SNGKEVVIKVIRPDILPVIQADLKLIYRLARWVPRLLPDGRRLRPTEVVREYEKTLIDEL  204
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVS---SYQQAGIPV  418
+            +L  E+ N    + NF N   +  P     + ++ ++V      +PVS   + ++ G  +
+Sbjct  205  NLLRESANAIQLRRNFENSPMLYIPEVYSDYCSQNMMVMERIYGIPVSDVAALEKNGTNM  264
+
+Query  419  DLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVV  478
+             L   +A  G+ +    +F D+F HAD+HPGNI V       S +  +  Q         
+Sbjct  265  KL---LAERGVKVFFTQVFRDSFFHADMHPGNIFV-------SHEHPENPQ---------  305
+
+Query  479  AVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRD  538
+                       + +D GIV  L   D R     F+A      ++VAEL +         +
+Sbjct  306  ----------YIGIDCGIVGSLNKEDKRYLAENFIAFFNRDYRKVAELHVDSGWVPPDTN  355
+
+Query  539  VEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLE  598
+            VE F  E A+           L ++    +L ++F       ++++     +   ++ +E
+Sbjct  356  VEDF--EFAIRTVCEPIFEKPLAEISFGHVLLNLFNTARRFNMEVQPQLVLLQKTLLYVE  413
+
+Query  599  GLGRSLDPKLDILEAARPFL  618
+            G+GR L P+LD+ + A+PFL
+Sbjct  414  GVGRQLYPQLDLWKTAKPFL  433
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Salmonella enterica subsp. enterica serovar Gallinarum str. 287/91]
+Sequence ID: B5RFM6.1 Length: 546
+Range 1: 145 to 433
+
+Score:99.0 bits(245), Expect:2e-20, 
+Method:Compositional matrix adjust., 
+Identities:80/320(25%), Positives:144/320(45%), Gaps:35/320(10%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDL-LLMKIGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQI  361
+            +N   V +KV+ P +L  +  DL L+ ++   V  +LP  + L   E+V E+EK ++ ++
+Sbjct  145  SNGKEVVIKVIRPDILPVIQADLKLIYRLARWVPRLLPDGRRLRPTEVVREYEKTLIDEL  204
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVS---SYQQAGIPV  418
+            +L  E+ N    + NF N   +  P     + ++ ++V      +PVS   + ++ G  +
+Sbjct  205  NLLRESANAIQLRRNFENSPMLYIPEVYSDYCSQNMMVMERIYGIPVSDVAALEKNGTNM  264
+
+Query  419  DLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVV  478
+             L   +A  G+ +    +F D+F HAD+HPGNI V       S +  +  Q         
+Sbjct  265  KL---LAERGVKVFFTQVFRDSFFHADMHPGNIFV-------SHEHPENPQ---------  305
+
+Query  479  AVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRD  538
+                       + +D GIV  L   D R     F+A      ++VAEL +         +
+Sbjct  306  ----------YIGIDCGIVGSLNKEDKRYLAENFIAFFNRDYRKVAELHVDSGWVPPDTN  355
+
+Query  539  VEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLE  598
+            VE F  E A+           L ++    +L ++F       ++++     +   ++ +E
+Sbjct  356  VEDF--EFAIRTVCEPIFEKPLAEISFGHVLLNLFNTARRFNMEVQPQLVLLQKTLLYVE  413
+
+Query  599  GLGRSLDPKLDILEAARPFL  618
+            G+GR L P+LD+ + A+PFL
+Sbjct  414  GVGRQLYPQLDLWKTAKPFL  433
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Aminoglycoside acetyltransferase regulator; AltName: Full=Ubiquinone biosynthesis protein UbiB [Providencia stuartii]
+Sequence ID: O07443.1 Length: 544
+Range 1: 148 to 431
+
+Score:98.6 bits(244), Expect:2e-20, 
+Method:Compositional matrix adjust., 
+Identities:79/312(25%), Positives:135/312(43%), Gaps:28/312(8%)
+
+Query  307  SVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQIDLRYE  366
+             V +KV+ P +L  +  D+ LM   +  + +LP  + L   E+V E+EK ++ +++L  E
+Sbjct  148  EVVLKVIRPDILPVIKADVKLMYRIANWVPLLPDGRRLRPKEVVREYEKTLIDELNLLRE  207
+
+Query  367  AQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQAGIPVDLKRKIAR  426
+            + N    + NF N   +  P     +    V+V      +PVS            + +A 
+Sbjct  208  SANAIQLRRNFENSSMLYVPEVYADYCRENVMVMERIYGIPVSDIAALKAQGTNMKILAE  267
+
+Query  427  LGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVPSSLCP  486
+             G+ +    +F D+F HAD+HPGNI V       S +  +       D L + +      
+Sbjct  268  RGVKVFFTQVFRDSFFHADMHPGNIFV-------SYEHPE-------DPLYIGI------  307
+
+Query  487  LRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEGFKTEM  546
+                  D GIV  L   D R     F+A      ++VAEL +         +VE F  E 
+Sbjct  308  ------DCGIVGSLNKEDKRYLAENFIAFFNRDYRKVAELHVDSGWVPADTNVEDF--EF  359
+
+Query  547  AMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLGRSLDP  606
+            A+           L ++    +L ++F       ++++     +   ++ +EGLGR L P
+Sbjct  360  AIRTVCEPIFEKPLAEISFGHVLLNLFNTARRFNMEVQPQLVLLQKTLLYIEGLGRQLYP  419
+
+Query  607  KLDILEAARPFL  618
+            +LD+ + A+PFL
+Sbjct  420  QLDLWKTAKPFL  431
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Candidatus Blochmanniella pennsylvanica str. BPEN]
+Sequence ID: Q491V8.1 Length: 546
+Range 1: 130 to 432
+
+Score:98.6 bits(244), Expect:2e-20, 
+Method:Compositional matrix adjust., 
+Identities:78/332(23%), Positives:144/332(43%), Gaps:30/332(9%)
+
+Query  288  AGVSRAQVPGHQPEATNLISVAVKVLHPGLLAQVHMDLLLM-KIGSRVLGVLPGIKWLSL  346
+            A  S +QV   + +  N   + +K++ PGLL  + +D+ LM ++   +   LP  +    
+Sbjct  130  ASASISQVHSARLKKNNK-DIVIKIIRPGLLPVIKIDICLMYRLAKWICKFLPEGRKFKF  188
+
+Query  347  PEIVEEFEKLMVQQIDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESV  406
+             E+V E+EK +  +++L  E  N    + NF+  + +  P     F +  V+V      +
+Sbjct  189  SEVVSEYEKTLFNELNLLKETANTIQLRRNFKKSQILYIPKVYVDFCSENVMVMERIYGI  248
+
+Query  407  PVSSYQQAGIPVDLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQ  466
+            PV +           + +A  GI +    +F D+F H D+HPGNI +   +         
+Sbjct  249  PVYNLVALKKQKTNMKLLAERGIEIFFTQVFRDSFFHGDMHPGNIFISYKH---------  299
+
+Query  467  LQQADICDTLVVAVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAEL  526
+                          P +  P + + +D GIV  L   D     A F+A      +++AEL
+Sbjct  300  --------------PGN--P-KYISVDCGIVGSLNKKDKYYLAANFIAFFNHDYRKIAEL  342
+
+Query  527  ILHHARASECRDVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESN  586
+             L         ++E F+  M  +     +    LEK+  S +L  +F       ++++  
+Sbjct  343  HLDSGWIPLDTNIEDFECAMRTVFEPIFEQ--PLEKIPFSKILLYLFNTARYFNMEIQPQ  400
+
+Query  587  FASIVFAIMVLEGLGRSLDPKLDILEAARPFL  618
+               +   ++ +EG+ R L P L++ ++A+PFL
+Sbjct  401  LILLQKTLLYIEGIVRQLYPNLNLWKSAQPFL  432
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Histophilus somni 129PT]
+Sequence ID: Q0I208.1 Length: 544
+Range 1: 151 to 435
+
+Score:98.2 bits(243), Expect:2e-20, 
+Method:Compositional matrix adjust., 
+Identities:80/319(25%), Positives:141/319(44%), Gaps:41/319(12%)
+
+Query  307  SVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGI----KWLSLPEIVEEFEKLMVQQID  362
+             V +KVL P +  Q+  DL  M    ++ G+LP +      L   E+++E+EK +  ++D
+Sbjct  151  EVVIKVLRPNIQPQIEADLSWM---YKLAGLLPKLFREGYRLRAVEVIQEYEKTLRDELD  207
+
+Query  363  LRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVS---SYQQAGIPVD  419
+            LR E  N    + NF +   +  P     F  + V+V      +PVS   + Q+ G  + 
+Sbjct  208  LRVEMANAIKLRENFLDSPMLYIPKMYEAFCHKNVIVMERIYGIPVSDVETLQRNGTDMK  267
+
+Query  420  LKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVA  479
+            L   +A  G+ +    +F D+F HAD+HPGNI V                          
+Sbjct  268  L---LAERGVQVFFTQVFRDSFFHADMHPGNIFVN-------------------------  299
+
+Query  480  VPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDV  539
+             P      + + +D GIV +L   D R     F+A      +RVA++ +      +  ++
+Sbjct  300  -PHYPENPQYIGIDCGIVGKLNESDKRYLAESFVAFFNRDYRRVAQMHVDAGWTPQDTNI  358
+
+Query  540  EGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEG  599
+            + F  E A            L ++  + +L ++F +     ++++     +   ++ +EG
+Sbjct  359  DDF--EQAFREVCEPIFAKPLSEISFAQVLLNLFNVAREFNMQVQPQLVLLQKTLLYIEG  416
+
+Query  600  LGRSLDPKLDILEAARPFL  618
+            LGR L P+LD+ + A+PFL
+Sbjct  417  LGRQLYPQLDLWDTAKPFL  435
+
+
+
+
+Range 2: 60 to 140
+
+Score:42.0 bits(97), Expect:0.014, 
+Method:Compositional matrix adjust., 
+Identities:25/81(31%), Positives:37/81(45%), Gaps:0/81(0%)
+
+Query  137  ATETSGPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGS  196
+            A +  GP +IKLGQ  STRRDLF      + + L   V         + + QA G    +
+Sbjct  60   ALQELGPVWIKLGQMLSTRRDLFPAEIADELALLQDNVEAFSGKIARQQIEQALGSSLEN  119
+
+Query  197  ILSFENREPVGSGCVAQVYKA  217
+              +  +   + S  +AQV+ A
+Sbjct  120  WFTDFDENALASASIAQVHTA  140
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Yersinia pestis Pestoides F]
+Sequence ID: A4TR37.1 Length: 543
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Yersinia pseudotuberculosis IP 31758]
+Sequence ID: A7FDE2.1 Length: 543
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Yersinia pestis Angola]
+Sequence ID: A9R429.1 Length: 543
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Yersinia pseudotuberculosis PB1/+]
+Sequence ID: B2K0Y6.1 Length: 543
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Yersinia pestis Antiqua]
+Sequence ID: Q1CBF8.1 Length: 543
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Yersinia pestis Nepal516]
+Sequence ID: Q1CNB2.1 Length: 543
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Yersinia pseudotuberculosis IP 32953]
+Sequence ID: Q66FS8.1 Length: 543
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Yersinia pestis]
+Sequence ID: Q8ZAM1.1 Length: 543 
+Range 1: 148 to 432
+
+Score:98.2 bits(243), Expect:3e-20, 
+Method:Compositional matrix adjust., 
+Identities:83/316(26%), Positives:137/316(43%), Gaps:35/316(11%)
+
+Query  307  SVAVKVLHPGLLAQVHMDLLLM-KIGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQIDLRY  365
+             V +KV+ P +L  +  D+ LM ++   V  +LP  + L   E+V E+EK ++ +++L  
+Sbjct  148  EVVLKVIRPDILPIIKADVRLMYRLAGWVPKLLPDGRRLRPREVVREYEKTLLDELNLLR  207
+
+Query  366  EAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVS---SYQQAGIPVDLKR  422
+            EA N    + NF +   +  P     +    VLV      +PVS   + +  G  + L  
+Sbjct  208  EAANAIQLRRNFEDSPMLYIPEVYSDYCRESVLVMERIYGIPVSDIAALEDQGTNMKL--  265
+
+Query  423  KIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVPS  482
+             +A  G+ +    +F D+F HAD+HPGNI V   +                D L + +  
+Sbjct  266  -LAERGVQVFFTQVFRDSFFHADMHPGNIFVSYEHP--------------HDPLYIGI--  308
+
+Query  483  SLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEGF  542
+                      D GIV  L   D R     F+A      +RVAEL +         +VE F
+Sbjct  309  ----------DCGIVGSLNKADKRYLAENFIAFFNRDYRRVAELHVDSGWVPRDTNVEDF  358
+
+Query  543  KTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLGR  602
+              E A+           L ++    +L ++F       ++++     +   ++ +EGLGR
+Sbjct  359  --EFAIRTVCEPIFEKPLAEISFGHVLLNLFNTARRFNMEVQPQLVLLQKTLLYVEGLGR  416
+
+Query  603  SLDPKLDILEAARPFL  618
+             L P+LD+   A+PFL
+Sbjct  417  QLYPQLDLWTTAKPFL  432
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Serratia proteamaculans 568]
+Sequence ID: A8G8C0.1 Length: 543
+Range 1: 130 to 432
+
+Score:97.8 bits(242), Expect:4e-20, 
+Method:Compositional matrix adjust., 
+Identities:86/335(26%), Positives:146/335(43%), Gaps:36/335(10%)
+
+Query  288  AGVSRAQVPGHQPEATNLISVAVKVLHPGLLAQVHMDLLLM-KIGSRVLGVLPGIKWLSL  346
+            A  S AQV   + + T    V +KV+ P +   +  D+ LM ++ + V  ++P  + L  
+Sbjct  130  ASASIAQVHTARLKTTGQ-EVVLKVIRPDIRPIIKADVRLMYRLAAWVPKLMPDGRRLRP  188
+
+Query  347  PEIVEEFEKLMVQQIDLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESV  406
+             E+V E+EK ++ +++L  EA N    + NF     +  P     +    VLV      +
+Sbjct  189  REVVREYEKTLLDELNLLREAANAIQLRRNFDGSPMLYVPEVYSDYCRESVLVMERIYGI  248
+
+Query  407  PVS---SYQQAGIPVDLKRKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQ  463
+            PVS   + ++ G  + L   +A  G+ +    +F D+F HAD+HPGNI V   +      
+Sbjct  249  PVSDIPTLEKQGTNMKL---LAERGVQVFFTQVFRDSFFHADMHPGNIFVSYEH------  299
+
+Query  464  EAQLQQADICDTLVVAVPSSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRV  523
+                             P   C    + +D GIV  L   D R     F+A      ++V
+Sbjct  300  -----------------PEDPC---YIGIDCGIVGSLNKDDKRYLAENFIAFFNRDYRKV  339
+
+Query  524  AELILHHARASECRDVEGFKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKL  583
+            AEL +         +VE F  E A+           L ++   ++L ++F       +++
+Sbjct  340  AELHVDSGWVPRDTNVEDF--EFAIRTVCEPIFEKPLSEISFGNVLLNLFNTARRFNMEV  397
+
+Query  584  ESNFASIVFAIMVLEGLGRSLDPKLDILEAARPFL  618
+            +     +   ++ +EGLGR L P+LD+   A+PFL
+Sbjct  398  QPQLVLLQKTLLYVEGLGRQLYPQLDLWTTAKPFL  432
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Shewanella woodyi ATCC 51908]
+Sequence ID: B1KR05.1 Length: 549
+Range 1: 144 to 432
+
+Score:97.4 bits(241), Expect:5e-20, 
+Method:Compositional matrix adjust., 
+Identities:82/317(26%), Positives:136/317(42%), Gaps:29/317(9%)
+
+Query  303  TNLISVAVKVLHPGLLAQVHMDLLLMKIGSRVLGVLPGI-KWLSLPEIVEEFEKLMVQQI  361
+            +N  +V +KVL P + AQV  DL LM   +  L  + G    L   E+VE++   +  ++
+Sbjct  144  SNGKAVVLKVLRPNVEAQVDADLHLMSQAANFLETVLGHGNRLRPAEVVEDYRTTIEGEL  203
+
+Query  362  DLRYEAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQAGIPVDLK  421
+            +L+ EA N    + NF +  ++  P          ++V    E +PVS            
+Sbjct  204  NLKLEALNAVKLRNNFLDSGSLYIPYMYEELCFTRLIVMERIEGIPVSDMAALKAQGTNL  263
+
+Query  422  RKIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVP  481
+            + +A  G+ +    +F DNF HAD+HPGNI V       S +  +       D   +   
+Sbjct  264  KVLAERGVELFFTQVFRDNFFHADMHPGNIFV-------SREHPE-------DPYYIG--  307
+
+Query  482  SSLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEG  541
+                      LD GI+  L   D R     F+A       R+A+L +     S   D+  
+Sbjct  308  ----------LDCGIMGTLTEEDKRYLAENFLAFFNRDYHRIAQLYIESGWVSPDTDIAA  357
+
+Query  542  FKTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLG  601
+            F  E A+ V         L+++    +L  +F+      + ++     +   ++ +EGLG
+Sbjct  358  F--EQAVKVVCEPMFNKPLDEISFGHVLLELFRTARRFDMVVQPQLVLLEKTLLYIEGLG  415
+
+Query  602  RSLDPKLDILEAARPFL  618
+            R L P+LD+ + A+PFL
+Sbjct  416  RQLYPQLDLWQTAKPFL  432
+
+
+
+
+Range 2: 65 to 140
+
+Score:45.8 bits(107), Expect:9e-04, 
+Method:Compositional matrix adjust., 
+Identities:23/76(30%), Positives:35/76(46%), Gaps:0/76(0%)
+
+Query  142  GPTYIKLGQWASTRRDLFSEAFCAQFSKLHVRVTPHPWTHTERFLRQAFGDDWGSILSFE  201
+            GP YIK GQ  STRRDL  + +  + + L  RV P   +     +    G    +     
+Sbjct  65   GPVYIKFGQMLSTRRDLLDDEWAEELAMLQDRVPPFDSSIAREMIELELGTSIDTYFDDF  124
+
+Query  202  NREPVGSGCVAQVYKA  217
+            +  P+ S  ++QV+ A
+Sbjct  125  DNTPLASASISQVHTA  140
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Aliivibrio salmonicida LFI1238]
+Sequence ID: B6EHA6.1 Length: 543
+Range 1: 148 to 434
+
+Score:97.1 bits(240), Expect:6e-20, 
+Method:Compositional matrix adjust., 
+Identities:74/315(23%), Positives:137/315(43%), Gaps:29/315(9%)
+
+Query  307  SVAVKVLHPGLLAQVHMDLLLM-KIGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQIDLRY  365
+             + +KV+ P +   +  D+ LM ++ + V   +P  + L   E++EE+EK ++ ++DLR 
+Sbjct  148  EIVLKVIRPDIRPVIEADIRLMYRMATLVEKHIPEARRLKPVEVIEEYEKTLIDELDLRR  207
+
+Query  366  EAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVSSYQQAGIPVDLKRKIA  425
+            EA N    + NF   + +  P  +    +  ++V      + VS  +Q        + +A
+Sbjct  208  EASNAMQLRRNFEGSEELYVPEVILDVSSEHLMVSERIYGIQVSDIEQLEKNGTNMKLLA  267
+
+Query  426  RLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVPSSLC  485
+              G+++    +F D+F HAD+HPGN+ V   N  +                         
+Sbjct  268  ERGVSVFFTQVFRDSFFHADMHPGNVFVNPDNPENP------------------------  303
+
+Query  486  PLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEGFKTE  545
+              + + LD GIV  L   D R      +       ++VA+L +         +VE F  E
+Sbjct  304  --QWIGLDCGIVGTLNKEDKRYLAENLLGFFNSDYRKVAQLHIDSGWVPAETNVEEF--E  359
+
+Query  546  MAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLGRSLD  605
+             A+ +         L ++    +L ++F       ++++     +   ++ +EGLGR L 
+Sbjct  360  FAIRIVCEPIFAKPLGEISFGHVLLNLFNTARRFNMEVQPQLVLLQKTLLYVEGLGRQLY  419
+
+Query  606  PKLDILEAARPFLLT  620
+            P+LD+   A+PFL T
+Sbjct  420  PQLDLWATAKPFLET  434
+
+
+
+
+>RecName: Full=Probable protein kinase UbiB; AltName: Full=Ubiquinone biosynthesis protein UbiB [Yersinia enterocolitica subsp. enterocolitica 8081]
+Sequence ID: A1JIF4.1 Length: 543
+Range 1: 148 to 432
+
+Score:97.1 bits(240), Expect:7e-20, 
+Method:Compositional matrix adjust., 
+Identities:83/316(26%), Positives:137/316(43%), Gaps:35/316(11%)
+
+Query  307  SVAVKVLHPGLLAQVHMDLLLM-KIGSRVLGVLPGIKWLSLPEIVEEFEKLMVQQIDLRY  365
+             V +KV+ P +L  +  D+ LM ++   V  +LP  + L   E+V E+EK ++ +++L  
+Sbjct  148  EVVLKVIRPDILPIIKADVRLMYRLAGWVPKLLPDGRRLRPREVVREYEKTLLDELNLLR  207
+
+Query  366  EAQNLEHFQVNFRNVKAVKFPTPLRPFVTREVLVETYEESVPVS---SYQQAGIPVDLKR  422
+            EA N    + NF +   +  P     +    VLV      +PVS   + +  G  + L  
+Sbjct  208  EAANAIQLRRNFEDSPMLYIPEVYSDYCRESVLVMERIYGIPVSDIAALEDQGTNMKL--  265
+
+Query  423  KIARLGINMLLKMIFVDNFVHADLHPGNILVQGANGLSSSQEAQLQQADICDTLVVAVPS  482
+             +A  G+ +    +F D+F HAD+HPGNI V   +                D L + +  
+Sbjct  266  -LAERGVQVFFTQVFRDSFFHADMHPGNIFVSYEHP--------------HDPLYIGI--  308
+
+Query  483  SLCPLRLVLLDAGIVAELQAPDLRNFRAVFMAVVMGQGQRVAELILHHARASECRDVEGF  542
+                      D GIV  L   D R     F+A      +RVAEL +         +VE F
+Sbjct  309  ----------DCGIVGSLNKADKRYLAENFIAFFNRDYRRVAELHVDSGWVPCDTNVEDF  358
+
+Query  543  KTEMAMLVTQARKNTITLEKLHVSSLLSSVFKLLMTHKVKLESNFASIVFAIMVLEGLGR  602
+              E A+           L ++    +L ++F       ++++     +   ++ +EGLGR
+Sbjct  359  --EFAIRTVCEPIFEKPLAEISFGHVLLNLFNTARRFNMEVQPQLVLLQKTLLYVEGLGR  416
+
+Query  603  SLDPKLDILEAARPFL  618
+             L P+LD+   A+PFL
+Sbjct  417  QLYPQLDLWTTAKPFL  432
+
+
+
+
+		
+
+
